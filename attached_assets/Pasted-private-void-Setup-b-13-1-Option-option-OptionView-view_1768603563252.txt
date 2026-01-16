@@ -1,0 +1,2593 @@
+private void <Setup>b__13_1(Option option, OptionView view) { }
+}
+
+// Namespace: Modules.Activities.ActionScene.Screen.Options
+public class OptionView : MonoBehaviour // TypeDefIndex: 6778
+{
+	// Fields
+	[SerializeField]
+	private TextMeshProUGUI[] _nameTexts; // 0x10
+	[SerializeField]
+	private GameObject[] _selectedHolders; // 0x14
+	[SerializeField]
+	private Button _selectionButton; // 0x18
+	[SerializeField]
+	private Image _patreonIcon; // 0x1C
+	private Option _option; // 0x20
+	private Func<Option, bool> _tryToggleOptionDelegate; // 0x24
+
+	// Methods
+
+	// RVA: 0x9B62C0 Offset: 0x9B62C0 VA: 0x9B62C0
+	public void Setup(Option option, Func<string, PatreonTierConfig> getPatreonTierConfigDelegate, Func<Option, bool> tryToggleOptionDelegate) { }
+
+	// RVA: 0x9B6654 Offset: 0x9B6654 VA: 0x9B6654
+	private void ToggleButtonHandler() { }
+
+	// RVA: 0x9B6628 Offset: 0x9B6628 VA: 0x9B6628
+	private void RefreshState() { }
+
+	// RVA: 0x9B66E4 Offset: 0x9B66E4 VA: 0x9B66E4
+	private void OnDestroy() { }
+
+	// RVA: 0x9B6824 Offset: 0x9B6824 VA: 0x9B6824
+	public void .ctor() { }
+}
+
+// Namespace: Modules.Activities.ActionScene.Options
+[Serializable]
+public class Option // TypeDefIndex: 6779
+{
+	// Fields
+	[CompilerGenerated]
+	private Action<Option> ToggleStateRequest; // 0x8
+	[CompilerGenerated]
+	private Action StateChanged; // 0xC
+	public string Name; // 0x10
+	public bool IsSelectedByDefault; // 0x14
+	public string PatreonTier; // 0x18
+	public string AnimationToPlay; // 0x1C
+	public string SkinToSet; // 0x20
+	public List<string> OptionsToDeselectWhenSelected; // 0x24
+	[SerializeField]
+	private SkeletonDataAsset _skeletonDataAsset; // 0x28
+	[SerializeField]
+	private List<string> _optionUids; // 0x2C
+	[CompilerGenerated]
+	private bool <IsSelected>k__BackingField; // 0x30
+
+	// Properties
+	public static string[] PatreonTiers { get; }
+	public string Uid { get; }
+	public bool IsSelected { get; set; }
+	public bool HasAnimation { get; }
+	public bool HasSkin { get; }
+
+	// Methods
+
+	[CompilerGenerated]
+	// RVA: 0x9B682C Offset: 0x9B682C VA: 0x9B682C
+	public void add_ToggleStateRequest(Action<Option> value) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9B68DC Offset: 0x9B68DC VA: 0x9B68DC
+	public void remove_ToggleStateRequest(Action<Option> value) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9B6588 Offset: 0x9B6588 VA: 0x9B6588
+	public void add_StateChanged(Action value) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9B6784 Offset: 0x9B6784 VA: 0x9B6784
+	public void remove_StateChanged(Action value) { }
+
+	// RVA: 0x9B698C Offset: 0x9B698C VA: 0x9B698C
+	public static string[] get_PatreonTiers() { }
+
+	// RVA: 0x9B69F0 Offset: 0x9B69F0 VA: 0x9B69F0
+	public string get_Uid() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9B6AE8 Offset: 0x9B6AE8 VA: 0x9B6AE8
+	public bool get_IsSelected() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9B6AF0 Offset: 0x9B6AF0 VA: 0x9B6AF0
+	private void set_IsSelected(bool value) { }
+
+	// RVA: 0x9B6AF8 Offset: 0x9B6AF8 VA: 0x9B6AF8
+	public bool get_HasAnimation() { }
+
+	// RVA: 0x9B6B64 Offset: 0x9B6B64 VA: 0x9B6B64
+	public bool get_HasSkin() { }
+
+	// RVA: 0x9B6BD0 Offset: 0x9B6BD0 VA: 0x9B6BD0
+	public void SetSkeletonDataAsset(SkeletonDataAsset skeletonDataAsset) { }
+
+	// RVA: 0x9B6BD8 Offset: 0x9B6BD8 VA: 0x9B6BD8
+	public void SetUids(List<string> optionUids) { }
+
+	// RVA: 0x9B6BE0 Offset: 0x9B6BE0 VA: 0x9B6BE0
+	public void Init() { }
+
+	// RVA: 0x9B6BEC Offset: 0x9B6BEC VA: 0x9B6BEC
+	public void SetSelected(bool selected) { }
+
+	// RVA: 0x9B6C0C Offset: 0x9B6C0C VA: 0x9B6C0C
+	public void TrySetState(bool selected) { }
+
+	// RVA: 0x9B66C4 Offset: 0x9B66C4 VA: 0x9B66C4
+	public void TryToggleState() { }
+
+	// RVA: 0x9B6C40 Offset: 0x9B6C40 VA: 0x9B6C40
+	public void .ctor() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+[Serializable]
+private sealed class OptionGroup.<>c // TypeDefIndex: 6780
+{
+	// Fields
+	public static readonly OptionGroup.<>c <>9; // 0x0
+	public static Action<Option> <>9__12_0; // 0x4
+	public static Func<Option, bool> <>9__12_1; // 0x8
+	public static Action<Option> <>9__13_1; // 0xC
+	public static Func<Option, bool> <>9__15_0; // 0x10
+	public static Func<Option, bool> <>9__15_1; // 0x14
+
+	// Methods
+
+	// RVA: 0x9B8718 Offset: 0x9B8718 VA: 0x9B8718
+	private static void .cctor() { }
+
+	// RVA: 0x9B877C Offset: 0x9B877C VA: 0x9B877C
+	public void .ctor() { }
+
+	// RVA: 0x9B8784 Offset: 0x9B8784 VA: 0x9B8784
+	internal void <Init>b__12_0(Option option) { }
+
+	// RVA: 0x9B87C0 Offset: 0x9B87C0 VA: 0x9B87C0
+	internal bool <Init>b__12_1(Option option) { }
+
+	// RVA: 0x9B8818 Offset: 0x9B8818 VA: 0x9B8818
+	internal void <OptionStateChangedHandler>b__13_1(Option optionToDeselect) { }
+
+	// RVA: 0x9B8858 Offset: 0x9B8858 VA: 0x9B8858
+	internal bool <OptionToggleStateRequestHandler>b__15_0(Option currentOption) { }
+
+	// RVA: 0x9B8874 Offset: 0x9B8874 VA: 0x9B8874
+	internal bool <OptionToggleStateRequestHandler>b__15_1(Option currentOption) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class OptionGroup.<>c__DisplayClass12_0 // TypeDefIndex: 6781
+{
+	// Fields
+	public Option option; // 0x8
+	public OptionGroup <>4__this; // 0xC
+
+	// Methods
+
+	// RVA: 0x9B7AE4 Offset: 0x9B7AE4 VA: 0x9B7AE4
+	public void .ctor() { }
+
+	// RVA: 0x9B8890 Offset: 0x9B8890 VA: 0x9B8890
+	internal void <Init>b__3() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class OptionGroup.<>c__DisplayClass13_0 // TypeDefIndex: 6782
+{
+	// Fields
+	public string optionUid; // 0x8
+
+	// Methods
+
+	// RVA: 0x9B81CC Offset: 0x9B81CC VA: 0x9B81CC
+	public void .ctor() { }
+
+	// RVA: 0x9B88B8 Offset: 0x9B88B8 VA: 0x9B88B8
+	internal bool <OptionStateChangedHandler>b__0(Option optionToDeselect) { }
+}
+
+// Namespace: Modules.Activities.ActionScene.Options
+[Serializable]
+public class OptionGroup // TypeDefIndex: 6783
+{
+	// Fields
+	[CompilerGenerated]
+	private Action<SpineSkeletonController> SelectedSkinsChanged; // 0x8
+	public bool IsHidden; // 0xC
+	public string Name; // 0x10
+	public OptionsSelectionType OptionsSelectionType; // 0x14
+	public SpineSkeletonController SpineSkeletonController; // 0x18
+	public List<Option> Options; // 0x1C
+	[CompilerGenerated]
+	private readonly List<string> <SelectedSkins>k__BackingField; // 0x20
+
+	// Properties
+	public List<string> SelectedSkins { get; }
+
+	// Methods
+
+	[CompilerGenerated]
+	// RVA: 0x9B6CD8 Offset: 0x9B6CD8 VA: 0x9B6CD8
+	public void add_SelectedSkinsChanged(Action<SpineSkeletonController> value) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9B6D88 Offset: 0x9B6D88 VA: 0x9B6D88
+	public void remove_SelectedSkinsChanged(Action<SpineSkeletonController> value) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9B6E38 Offset: 0x9B6E38 VA: 0x9B6E38
+	public List<string> get_SelectedSkins() { }
+
+	// RVA: 0x9B6E40 Offset: 0x9B6E40 VA: 0x9B6E40
+	public void OnValidate() { }
+
+	// RVA: 0x9B7064 Offset: 0x9B7064 VA: 0x9B7064
+	public void Init() { }
+
+	// RVA: 0x9B7D9C Offset: 0x9B7D9C VA: 0x9B7D9C
+	private void OptionStateChangedHandler(Option option) { }
+
+	// RVA: 0x9B7AEC Offset: 0x9B7AEC VA: 0x9B7AEC
+	private void RefreshSkins() { }
+
+	// RVA: 0x9B81D4 Offset: 0x9B81D4 VA: 0x9B81D4
+	private void OptionToggleStateRequestHandler(Option option) { }
+
+	// RVA: 0x9B7AA8 Offset: 0x9B7AA8 VA: 0x9B7AA8
+	private void SelectOption(Option option) { }
+
+	// RVA: 0x9B7A6C Offset: 0x9B7A6C VA: 0x9B7A6C
+	private void DeselectOption(Option option) { }
+
+	// RVA: 0x9B85E8 Offset: 0x9B85E8 VA: 0x9B85E8
+	public void .ctor() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9B86C8 Offset: 0x9B86C8 VA: 0x9B86C8
+	private void <Init>b__12_2(Option option) { }
+}
+
+// Namespace: Modules.Activities.ActionScene.Options
+public class OptionsController : MonoBehaviour // TypeDefIndex: 6784
+{
+	// Fields
+	[CompilerGenerated]
+	private Action<SpineSkeletonController> SelectedSkinsChanged; // 0x10
+	[SerializeField]
+	private List<OptionGroup> _optionGroups; // 0x14
+	private readonly List<OptionGroup> _optionGroupsWithSkins; // 0x18
+	[SerializeField]
+	private List<string> _optionUids; // 0x1C
+
+	// Properties
+	public List<OptionGroup> OptionGroups { get; }
+
+	// Methods
+
+	[CompilerGenerated]
+	// RVA: 0x9B14D8 Offset: 0x9B14D8 VA: 0x9B14D8
+	public void add_SelectedSkinsChanged(Action<SpineSkeletonController> value) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9B88E8 Offset: 0x9B88E8 VA: 0x9B88E8
+	public void remove_SelectedSkinsChanged(Action<SpineSkeletonController> value) { }
+
+	// RVA: 0x9B8998 Offset: 0x9B8998 VA: 0x9B8998
+	public List<OptionGroup> get_OptionGroups() { }
+
+	// RVA: 0x9B89A0 Offset: 0x9B89A0 VA: 0x9B89A0
+	private void OnValidate() { }
+
+	// RVA: 0x9B10C4 Offset: 0x9B10C4 VA: 0x9B10C4
+	public void Init() { }
+
+	// RVA: 0x9B1B64 Offset: 0x9B1B64 VA: 0x9B1B64
+	public void GetSkinsFor(SpineSkeletonController spineSkeletonController, List<string> skins) { }
+
+	// RVA: 0x9B8E28 Offset: 0x9B8E28 VA: 0x9B8E28
+	private void SelectedSkinsChangedHandler(SpineSkeletonController spineSkeletonController) { }
+
+	// RVA: 0x9B8E44 Offset: 0x9B8E44 VA: 0x9B8E44
+	public void .ctor() { }
+}
+
+// Namespace: Modules.Activities.ActionScene.Options
+public enum OptionsSelectionType // TypeDefIndex: 6785
+{
+	// Fields
+	public int value__; // 0x0
+	public const OptionsSelectionType OptionalSingleSelection = 0;
+	public const OptionsSelectionType ForceSingleSelection = 1;
+	public const OptionsSelectionType MultiSelection = 2;
+}
+
+// Namespace: 
+[CompilerGenerated]
+[Serializable]
+private sealed class AppController.<>c // TypeDefIndex: 6786
+{
+	// Fields
+	public static readonly AppController.<>c <>9; // 0x0
+	public static Action<DebugModal> <>9__39_0; // 0x4
+
+	// Methods
+
+	// RVA: 0x9BA498 Offset: 0x9BA498 VA: 0x9BA498
+	private static void .cctor() { }
+
+	// RVA: 0x9BA4FC Offset: 0x9BA4FC VA: 0x9BA4FC
+	public void .ctor() { }
+
+	// RVA: 0x9BA504 Offset: 0x9BA504 VA: 0x9BA504
+	internal void <DebugButtonHandler>b__39_0(DebugModal _) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private struct AppController.<AsyncInit>d__26 : IAsyncStateMachine // TypeDefIndex: 6787
+{
+	// Fields
+	public int <>1__state; // 0x0
+	public AsyncVoidMethodBuilder <>t__builder; // 0x4
+	private TaskAwaiter <>u__1; // 0x14
+	private TaskAwaiter<List<string>> <>u__2; // 0x18
+
+	// Methods
+
+	// RVA: 0x9BA508 Offset: 0x9BA508 VA: 0x9BA508 Slot: 4
+	private void MoveNext() { }
+
+	[DebuggerHidden]
+	// RVA: 0x9BAA34 Offset: 0x9BAA34 VA: 0x9BAA34 Slot: 5
+	private void SetStateMachine(IAsyncStateMachine stateMachine) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private struct AppController.<StartGame>d__33 : IAsyncStateMachine // TypeDefIndex: 6788
+{
+	// Fields
+	public int <>1__state; // 0x0
+	public AsyncVoidMethodBuilder <>t__builder; // 0x4
+	public AppController <>4__this; // 0x14
+	public GameStateDto gameStateDto; // 0x18
+	private Task<GameObject> <gameControllerLoadingTask>5__2; // 0x1C
+	private TaskAwaiter <>u__1; // 0x20
+	private TaskAwaiter<GameObject> <>u__2; // 0x24
+
+	// Methods
+
+	// RVA: 0x9BAA40 Offset: 0x9BAA40 VA: 0x9BAA40 Slot: 4
+	private void MoveNext() { }
+
+	[DebuggerHidden]
+	// RVA: 0x9BB538 Offset: 0x9BB538 VA: 0x9BB538 Slot: 5
+	private void SetStateMachine(IAsyncStateMachine stateMachine) { }
+}
+
+// Namespace: GoldenCoast.Scripts
+public class AppController : MonoBehaviour // TypeDefIndex: 6789
+{
+	// Fields
+	[SerializeField]
+	private CameraManager _cameraManager; // 0x10
+	[SerializeField]
+	private LinksManager _linksManager; // 0x14
+	[SerializeField]
+	private AudioManager _audioManager; // 0x18
+	[SerializeField]
+	private PatreonManager _patreonManager; // 0x1C
+	[SerializeField]
+	private SavesManager _savesManager; // 0x20
+	[SerializeField]
+	private ScreensManager _screensManager; // 0x24
+	[SerializeField]
+	private ModalsManager _modalsManager; // 0x28
+	[SerializeField]
+	private PushNotificationsPlayer _pushNotificationsPlayer; // 0x2C
+	[SerializeField]
+	private ActivitiesManager _activitiesManager; // 0x30
+	[SerializeField]
+	private CurtainController _curtainController; // 0x34
+	[SerializeField]
+	private ActionSceneConfigsProvider _actionSceneConfigsProvider; // 0x38
+	[SerializeField]
+	private SlidesConfigsProvider _slidesConfigsProvider; // 0x3C
+	[SerializeField]
+	private AddressableGameObject _gameControllerPrefab; // 0x40
+	[SerializeField]
+	private GameObject _reporterPrefab; // 0x44
+	[SerializeField]
+	private GameObject _devCanvas; // 0x48
+	[SerializeField]
+	private Button _debugButton; // 0x4C
+	[SerializeField]
+	private OstPlayer _ostPlayer; // 0x50
+	private AppStateManager _appStateManager; // 0x54
+	private ProgressManager _progressManager; // 0x58
+	private SettingsManager _settingsManager; // 0x5C
+	private DisplayManager _displayManager; // 0x60
+	private NotificationsManager _notificationsManager; // 0x64
+	private GameController _gameController; // 0x68
+	private LocalContext _appContext; // 0x6C
+
+	// Methods
+
+	// RVA: 0x9B8F24 Offset: 0x9B8F24 VA: 0x9B8F24
+	private void Start() { }
+
+	// RVA: 0x9B9190 Offset: 0x9B9190 VA: 0x9B9190
+	private void InstantiateReporter() { }
+
+	[AsyncStateMachine(typeof(AppController.<AsyncInit>d__26))]
+	// RVA: 0x9B90FC Offset: 0x9B90FC VA: 0x9B90FC
+	private void AsyncInit() { }
+
+	// RVA: 0x9B9248 Offset: 0x9B9248 VA: 0x9B9248
+	private void InitContext() { }
+
+	// RVA: 0x9B97A8 Offset: 0x9B97A8 VA: 0x9B97A8
+	private void InitApp() { }
+
+	// RVA: 0x9B9908 Offset: 0x9B9908 VA: 0x9B9908
+	private void InitUI() { }
+
+	// RVA: 0x9B9B4C Offset: 0x9B9B4C VA: 0x9B9B4C
+	private void ExitToMenuButtonHandler() { }
+
+	// RVA: 0x9B99C8 Offset: 0x9B99C8 VA: 0x9B99C8
+	private void ShowMainScreen() { }
+
+	// RVA: 0x9B9B6C Offset: 0x9B9B6C VA: 0x9B9B6C
+	private void StartNewGame() { }
+
+	[AsyncStateMachine(typeof(AppController.<StartGame>d__33))]
+	// RVA: 0x9B9B74 Offset: 0x9B9B74 VA: 0x9B9B74
+	private void StartGame(GameStateDto gameStateDto) { }
+
+	// RVA: 0x9B9C28 Offset: 0x9B9C28 VA: 0x9B9C28
+	private void SaveGameHandler(GameStateDto gameStateDto, string saveName, string saveDescription) { }
+
+	// RVA: 0x9B9CE0 Offset: 0x9B9CE0 VA: 0x9B9CE0
+	private void AutoSaveGameHandler(GameStateDto gameStateDto, string saveDescription) { }
+
+	// RVA: 0x9B9D90 Offset: 0x9B9D90 VA: 0x9B9D90
+	private void ShowSavesModal() { }
+
+	// RVA: 0x9B9E50 Offset: 0x9B9E50 VA: 0x9B9E50
+	private void SaveMetaDtoSelectedHandler(SaveMetaDto saveMetaDto) { }
+
+	// RVA: 0x9B9F7C Offset: 0x9B9F7C VA: 0x9B9F7C
+	private void GameStoppedHandler(SaveMetaDto saveMetaDto) { }
+
+	// RVA: 0x9BA070 Offset: 0x9BA070 VA: 0x9BA070
+	private void DebugButtonHandler() { }
+
+	// RVA: 0x9BA214 Offset: 0x9BA214 VA: 0x9BA214
+	public void .ctor() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BA21C Offset: 0x9BA21C VA: 0x9BA21C
+	private void <Start>b__24_0() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BA284 Offset: 0x9BA284 VA: 0x9BA284
+	private void <InitApp>b__28_0(MainMenuScreen screen) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BA368 Offset: 0x9BA368 VA: 0x9BA368
+	private void <InitUI>b__29_0(InGameMenuModal modal) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BA400 Offset: 0x9BA400 VA: 0x9BA400
+	private void <ShowSavesModal>b__36_0(SavesModal modal) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+[Serializable]
+private sealed class GameController.<>c // TypeDefIndex: 6790
+{
+	// Fields
+	public static readonly GameController.<>c <>9; // 0x0
+	public static Action<ActionSceneActivity, string> <>9__33_2; // 0x4
+	public static Action<SlidesActivity, string> <>9__33_3; // 0x8
+	public static Action<BookMinigameActivity, string> <>9__33_4; // 0xC
+	public static Action<BookMinigameActivity, string> <>9__33_5; // 0x10
+
+	// Methods
+
+	// RVA: 0x9BF170 Offset: 0x9BF170 VA: 0x9BF170
+	private static void .cctor() { }
+
+	// RVA: 0x9BF1D4 Offset: 0x9BF1D4 VA: 0x9BF1D4
+	public void .ctor() { }
+
+	// RVA: 0x9BF1DC Offset: 0x9BF1DC VA: 0x9BF1DC
+	internal void <InitGameManagers>b__33_2(ActionSceneActivity activity, string parameters) { }
+
+	// RVA: 0x9BF204 Offset: 0x9BF204 VA: 0x9BF204
+	internal void <InitGameManagers>b__33_3(SlidesActivity activity, string parameters) { }
+
+	// RVA: 0x9BF22C Offset: 0x9BF22C VA: 0x9BF22C
+	internal void <InitGameManagers>b__33_4(BookMinigameActivity activity, string parameters) { }
+
+	// RVA: 0x9BF230 Offset: 0x9BF230 VA: 0x9BF230
+	internal void <InitGameManagers>b__33_5(BookMinigameActivity activity, string parameters) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class GameController.<>c__DisplayClass33_0 // TypeDefIndex: 6791
+{
+	// Fields
+	public LocationView locationView; // 0x8
+	public GameController <>4__this; // 0xC
+
+	// Methods
+
+	// RVA: 0x9BED08 Offset: 0x9BED08 VA: 0x9BED08
+	public void .ctor() { }
+
+	// RVA: 0x9BF234 Offset: 0x9BF234 VA: 0x9BF234
+	internal void <InitGameManagers>b__8(GenericPopupModal modal) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class GameController.<>c__DisplayClass33_1 // TypeDefIndex: 6792
+{
+	// Fields
+	public ItemConfig itemConfig; // 0x8
+	public GameController <>4__this; // 0xC
+
+	// Methods
+
+	// RVA: 0x9BED10 Offset: 0x9BED10 VA: 0x9BED10
+	public void .ctor() { }
+
+	// RVA: 0x9BF368 Offset: 0x9BF368 VA: 0x9BF368
+	internal void <InitGameManagers>b__9(GenericPopupModal modal) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class GameController.<>c__DisplayClass34_0<TActivityController> // TypeDefIndex: 6793
+{
+	// Fields
+	public GameController <>4__this; // 0x0
+	public Action<TActivityController, string> setupDelegate; // 0x0
+	public Action<TActivityController> <>9__2; // 0x0
+	public Action<TActivityController> <>9__3; // 0x0
+
+	// Methods
+
+	// RVA: -1 Offset: -1
+	public void .ctor() { }
+	/* GenericInstMethod :
+	|
+	|-RVA: 0xC947C4 Offset: 0xC947C4 VA: 0xC947C4
+	|-GameController.<>c__DisplayClass34_0<object>..ctor
+	*/
+
+	// RVA: -1 Offset: -1
+	internal void <GetRegisterActivityDelegate>b__0(string parameters) { }
+	/* GenericInstMethod :
+	|
+	|-RVA: 0xC947CC Offset: 0xC947CC VA: 0xC947CC
+	|-GameController.<>c__DisplayClass34_0<object>.<GetRegisterActivityDelegate>b__0
+	*/
+
+	// RVA: -1 Offset: -1
+	internal void <GetRegisterActivityDelegate>b__2(TActivityController _) { }
+	/* GenericInstMethod :
+	|
+	|-RVA: 0xC9494C Offset: 0xC9494C VA: 0xC9494C
+	|-GameController.<>c__DisplayClass34_0<object>.<GetRegisterActivityDelegate>b__2
+	*/
+
+	// RVA: -1 Offset: -1
+	internal void <GetRegisterActivityDelegate>b__3(TActivityController _) { }
+	/* GenericInstMethod :
+	|
+	|-RVA: 0xC94990 Offset: 0xC94990 VA: 0xC94990
+	|-GameController.<>c__DisplayClass34_0<object>.<GetRegisterActivityDelegate>b__3
+	*/
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class GameController.<>c__DisplayClass34_1<TActivityController> // TypeDefIndex: 6794
+{
+	// Fields
+	public string parameters; // 0x0
+	public GameController.<>c__DisplayClass34_0<TActivityController> CS$<>8__locals1; // 0x0
+
+	// Methods
+
+	// RVA: -1 Offset: -1
+	public void .ctor() { }
+	/* GenericInstMethod :
+	|
+	|-RVA: 0xC94C00 Offset: 0xC94C00 VA: 0xC94C00
+	|-GameController.<>c__DisplayClass34_1<object>..ctor
+	*/
+
+	// RVA: -1 Offset: -1
+	internal void <GetRegisterActivityDelegate>b__1(TActivityController activity) { }
+	/* GenericInstMethod :
+	|
+	|-RVA: 0xC94C08 Offset: 0xC94C08 VA: 0xC94C08
+	|-GameController.<>c__DisplayClass34_1<object>.<GetRegisterActivityDelegate>b__1
+	*/
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class GameController.<>c__DisplayClass47_0 // TypeDefIndex: 6795
+{
+	// Fields
+	public GameController <>4__this; // 0x8
+	public SaveMetaDto saveToLoad; // 0xC
+
+	// Methods
+
+	// RVA: 0x9BE640 Offset: 0x9BE640 VA: 0x9BE640
+	public void .ctor() { }
+
+	// RVA: 0x9BF49C Offset: 0x9BF49C VA: 0x9BF49C
+	internal void <StopGame>b__0() { }
+}
+
+// Namespace: GoldenCoast.Scripts
+public class GameController : MonoBehaviour // TypeDefIndex: 6796
+{
+	// Fields
+	[SerializeField]
+	private SpineCharactersProvider _spineCharactersProvider; // 0x10
+	[SerializeField]
+	private ScriptsProvider _scriptsProvider; // 0x14
+	[SerializeField]
+	private ScriptPlayerController _scriptPlayerController; // 0x18
+	[SerializeField]
+	private LocationsManager _locationsManager; // 0x1C
+	[SerializeField]
+	private SequenceConfigsProvider _sequenceConfigsProvider; // 0x20
+	[SerializeField]
+	private ItemConfigsProvider _itemConfigsProvider; // 0x24
+	private LocalContext _appContext; // 0x28
+	private ScreensManager _screensManager; // 0x2C
+	private ModalsManager _modalsManager; // 0x30
+	private ActivitiesManager _activitiesManager; // 0x34
+	private CurtainController _curtainController; // 0x38
+	private ProgressManager _progressManager; // 0x3C
+	private NotificationsManager _notificationsManager; // 0x40
+	private GameHudScreen _gameHudScreen; // 0x44
+	private ActionSceneConfigsProvider _actionSceneConfigsProvider; // 0x48
+	private SlidesConfigsProvider _slidesConfigsProvider; // 0x4C
+	private OstPlayer _ostPlayer; // 0x50
+	private ScriptParser _scriptParser; // 0x54
+	private WalletManager _walletManager; // 0x58
+	private TimeManager _timeManager; // 0x5C
+	private CharacterHeartsManager _characterHeartsManager; // 0x60
+	private InventoryManager _inventoryManager; // 0x64
+	private SequencesManager _sequencesManager; // 0x68
+	private ScriptExecutionController _scriptExecutionController; // 0x6C
+	private PhoneScriptPlayerView _phoneScriptPlayerView; // 0x70
+	private GameState _gameState; // 0x74
+	private Action<SaveMetaDto> _gameStoppedCallback; // 0x78
+	private Action<GameStateDto, string> _autoSaveRequestCallback; // 0x7C
+	private Action<GameStateDto, string, string> _saveRequestCallback; // 0x80
+
+	// Methods
+
+	// RVA: 0x9BB06C Offset: 0x9BB06C VA: 0x9BB06C
+	public void Init(LocalContext appContext) { }
+
+	// RVA: 0x9BB544 Offset: 0x9BB544 VA: 0x9BB544
+	private void InitGameContext(LocalContext appContext) { }
+
+	// RVA: 0x9BC944 Offset: 0x9BC944 VA: 0x9BC944
+	private void TimeChangedHandler() { }
+
+	// RVA: 0x9BC7C0 Offset: 0x9BC7C0 VA: 0x9BC7C0
+	private void InitNotifications() { }
+
+	// RVA: 0x9BBD24 Offset: 0x9BBD24 VA: 0x9BBD24
+	private void InitGameManagers() { }
+
+	// RVA: -1 Offset: -1
+	private Action<string> GetRegisterActivityDelegate<TActivityController>(Action<TActivityController, string> setupDelegate) { }
+	/* GenericInstMethod :
+	|
+	|-RVA: 0xAAD878 Offset: 0xAAD878 VA: 0xAAD878
+	|-GameController.GetRegisterActivityDelegate<object>
+	*/
+
+	// RVA: 0x9BCB78 Offset: 0x9BCB78 VA: 0x9BCB78
+	private void SetBedroomButtonInteractable(bool isInteractable) { }
+
+	// RVA: 0x9BCBF8 Offset: 0x9BCBF8 VA: 0x9BCBF8
+	private void SetMapButtonInteractable(bool isInteractable) { }
+
+	// RVA: 0x9BCC78 Offset: 0x9BCC78 VA: 0x9BCC78
+	private void SetTimeSkipButtonInteractable(bool isInteractable) { }
+
+	// RVA: 0x9BCCC0 Offset: 0x9BCCC0 VA: 0x9BCCC0
+	private void SetInventoryButtonInteractable(bool isInteractable) { }
+
+	// RVA: 0x9BC66C Offset: 0x9BC66C VA: 0x9BC66C
+	private void InitUI() { }
+
+	// RVA: 0x9BB08C Offset: 0x9BB08C VA: 0x9BB08C
+	public void StartGame(GameStateDto gameStateDto, Action<GameStateDto, string> autoSaveRequestCallback, Action<GameStateDto, string, string> saveRequestCallback, Action<SaveMetaDto> gameStoppedCallback) { }
+
+	// RVA: 0x9BDBC8 Offset: 0x9BDBC8 VA: 0x9BDBC8
+	private void LoadGameHandler() { }
+
+	// RVA: 0x9BDC88 Offset: 0x9BDC88 VA: 0x9BDC88
+	private void SaveGameWithNameHandler(string saveName) { }
+
+	// RVA: 0x9BE438 Offset: 0x9BE438 VA: 0x9BE438
+	private void AutoSaveCurrentGame() { }
+
+	// RVA: 0x9BDCF4 Offset: 0x9BDCF4 VA: 0x9BDCF4
+	private void RefreshGameState() { }
+
+	// RVA: 0x9BE25C Offset: 0x9BE25C VA: 0x9BE25C
+	private string GetSaveDescription() { }
+
+	// RVA: 0x9BE494 Offset: 0x9BE494 VA: 0x9BE494
+	private void ShowGameCompletedModal() { }
+
+	// RVA: 0x9BE554 Offset: 0x9BE554 VA: 0x9BE554
+	private void StopGame(SaveMetaDto saveToLoad) { }
+
+	// RVA: 0x9BE648 Offset: 0x9BE648 VA: 0x9BE648
+	public void .ctor() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BE650 Offset: 0x9BE650 VA: 0x9BE650
+	private void <InitGameManagers>b__33_0() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BE740 Offset: 0x9BE740 VA: 0x9BE740
+	private void <InitGameManagers>b__33_1() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BE7C4 Offset: 0x9BE7C4 VA: 0x9BE7C4
+	private void <InitGameManagers>b__33_6(string uid) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BEA74 Offset: 0x9BEA74 VA: 0x9BEA74
+	private void <InitGameManagers>b__33_7(string popupCategory, string popupValue) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BED18 Offset: 0x9BED18 VA: 0x9BED18
+	private void <InitUI>b__39_0(DebugModal modal) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BEDE0 Offset: 0x9BEDE0 VA: 0x9BEDE0
+	private void <InitUI>b__39_2(Script script) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BEE40 Offset: 0x9BEE40 VA: 0x9BEE40
+	private void <InitUI>b__39_1(InGameMenuModal modal) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BEF8C Offset: 0x9BEF8C VA: 0x9BEF8C
+	private void <InitUI>b__39_3() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BEF94 Offset: 0x9BEF94 VA: 0x9BEF94
+	private void <StartGame>b__40_0(InventoryModal modal) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BEFC4 Offset: 0x9BEFC4 VA: 0x9BEFC4
+	private void <LoadGameHandler>b__41_0(SavesModal modal) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BF05C Offset: 0x9BF05C VA: 0x9BF05C
+	private void <LoadGameHandler>b__41_1(SaveMetaDto dto) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BF0D0 Offset: 0x9BF0D0 VA: 0x9BF0D0
+	private void <ShowGameCompletedModal>b__46_0(GameCompletedModal modal) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9BF168 Offset: 0x9BF168 VA: 0x9BF168
+	private void <ShowGameCompletedModal>b__46_1() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+[Serializable]
+private sealed class GameState.<>c // TypeDefIndex: 6797
+{
+	// Fields
+	public static readonly GameState.<>c <>9; // 0x0
+	public static Func<KeyValuePair<string, LocationScheduleDto>, string> <>9__16_0; // 0x4
+	public static Func<KeyValuePair<string, LocationScheduleDto>, LocationSchedule> <>9__16_1; // 0x8
+	public static Func<KeyValuePair<string, LocationObjectScheduleDto>, string> <>9__16_2; // 0xC
+	public static Func<KeyValuePair<string, LocationObjectScheduleDto>, LocationObjectSchedule> <>9__16_3; // 0x10
+	public static Func<KeyValuePair<string, LocationSchedule>, string> <>9__17_0; // 0x14
+	public static Func<KeyValuePair<string, LocationSchedule>, LocationScheduleDto> <>9__17_1; // 0x18
+	public static Func<KeyValuePair<string, LocationObjectSchedule>, string> <>9__17_2; // 0x1C
+	public static Func<KeyValuePair<string, LocationObjectSchedule>, LocationObjectScheduleDto> <>9__17_3; // 0x20
+	public static Func<Sequence, SequenceDto> <>9__17_4; // 0x24
+
+	// Methods
+
+	// RVA: 0x9BF8B0 Offset: 0x9BF8B0 VA: 0x9BF8B0
+	private static void .cctor() { }
+
+	// RVA: 0x9BF914 Offset: 0x9BF914 VA: 0x9BF914
+	public void .ctor() { }
+
+	// RVA: 0x9BF91C Offset: 0x9BF91C VA: 0x9BF91C
+	internal string <.ctor>b__16_0(KeyValuePair<string, LocationScheduleDto> x) { }
+
+	// RVA: 0x9BF95C Offset: 0x9BF95C VA: 0x9BF95C
+	internal LocationSchedule <.ctor>b__16_1(KeyValuePair<string, LocationScheduleDto> x) { }
+
+	// RVA: 0x9BF9D0 Offset: 0x9BF9D0 VA: 0x9BF9D0
+	internal string <.ctor>b__16_2(KeyValuePair<string, LocationObjectScheduleDto> x) { }
+
+	// RVA: 0x9BFA10 Offset: 0x9BFA10 VA: 0x9BFA10
+	internal LocationObjectSchedule <.ctor>b__16_3(KeyValuePair<string, LocationObjectScheduleDto> x) { }
+
+	// RVA: 0x9BFA84 Offset: 0x9BFA84 VA: 0x9BFA84
+	internal string <ToGameStateDto>b__17_0(KeyValuePair<string, LocationSchedule> x) { }
+
+	// RVA: 0x9BFAC4 Offset: 0x9BFAC4 VA: 0x9BFAC4
+	internal LocationScheduleDto <ToGameStateDto>b__17_1(KeyValuePair<string, LocationSchedule> x) { }
+
+	// RVA: 0x9BFB18 Offset: 0x9BFB18 VA: 0x9BFB18
+	internal string <ToGameStateDto>b__17_2(KeyValuePair<string, LocationObjectSchedule> x) { }
+
+	// RVA: 0x9BFB58 Offset: 0x9BFB58 VA: 0x9BFB58
+	internal LocationObjectScheduleDto <ToGameStateDto>b__17_3(KeyValuePair<string, LocationObjectSchedule> x) { }
+
+	// RVA: 0x9BFBAC Offset: 0x9BFBAC VA: 0x9BFBAC
+	internal SequenceDto <ToGameStateDto>b__17_4(Sequence progress) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class GameState.<>c__DisplayClass16_0 // TypeDefIndex: 6798
+{
+	// Fields
+	public SequenceConfigsProvider sequenceConfigsProvider; // 0x8
+
+	// Methods
+
+	// RVA: 0x9BF5E0 Offset: 0x9BF5E0 VA: 0x9BF5E0
+	public void .ctor() { }
+
+	// RVA: 0x9BFBD0 Offset: 0x9BFBD0 VA: 0x9BFBD0
+	internal Sequence <.ctor>b__4(SequenceDto sequenceDto) { }
+}
+
+// Namespace: GoldenCoast.Scripts
+public class GameState // TypeDefIndex: 6799
+{
+	// Fields
+	private const string StartLocation = "NateRoom";
+	private const int StartTime = 0;
+	private const int StartBalance = 0;
+	private const string StartSequence = "mainsequence";
+	public bool BedroomButtonInteractable; // 0x8
+	public bool MapButtonInteractable; // 0x9
+	public bool TimeSkipButtonInteractable; // 0xA
+	public bool InventoryButtonInteractable; // 0xB
+	public string CurrentLocation; // 0xC
+	public int CurrentTime; // 0x10
+	public int CurrentBalance; // 0x14
+	public readonly Dictionary<string, LocationSchedule> LocationSchedules; // 0x18
+	public readonly Dictionary<string, LocationObjectSchedule> LocationObjectSchedules; // 0x1C
+	public readonly List<Sequence> Sequences; // 0x20
+	public readonly Dictionary<string, int> CharacterHeartsProgress; // 0x24
+	public readonly List<string> Inventory; // 0x28
+
+	// Methods
+
+	// RVA: 0x9BCD40 Offset: 0x9BCD40 VA: 0x9BCD40
+	public void .ctor(GameStateDto gameStateDto, SequenceConfigsProvider sequenceConfigsProvider) { }
+
+	// RVA: 0x9BDD88 Offset: 0x9BDD88 VA: 0x9BDD88
+	public GameStateDto ToGameStateDto() { }
+}
+
+// Namespace: 
+[Preserve]
+private sealed class GameStateDto.GameStateDtoFormatter : MemoryPackFormatter<GameStateDto> // TypeDefIndex: 6800
+{
+	// Methods
+
+	[Preserve]
+	// RVA: 0x9C1740 Offset: 0x9C1740 VA: 0x9C1740 Slot: 8
+	public override void Serialize(ref MemoryPackWriter writer, ref GameStateDto value) { }
+
+	[Preserve]
+	// RVA: 0x9C17AC Offset: 0x9C17AC VA: 0x9C17AC Slot: 9
+	public override void Deserialize(ref MemoryPackReader reader, ref GameStateDto value) { }
+
+	// RVA: 0x9C0394 Offset: 0x9C0394 VA: 0x9C0394
+	public void .ctor() { }
+}
+
+// Namespace: GoldenCoast.Scripts
+public class GameStateDto : IMemoryPackable<GameStateDto>, IMemoryPackFormatterRegister // TypeDefIndex: 6801
+{
+	// Fields
+	public bool BedroomButtonInteractable; // 0x8
+	public bool MapButtonInteractable; // 0x9
+	public bool TimeSkipButtonInteractable; // 0xA
+	public string CurrentLocation; // 0xC
+	public int CurrentTime; // 0x10
+	public int CurrentBalance; // 0x14
+	public Dictionary<string, LocationScheduleDto> LocationSchedules; // 0x18
+	public Dictionary<string, LocationObjectScheduleDto> LocationObjectSchedules; // 0x1C
+	public List<SequenceDto> Sequences; // 0x20
+	public Dictionary<string, int> CharacterHeartsProgress; // 0x24
+	public bool InventoryButtonInteractable; // 0x28
+	public List<string> Inventory; // 0x2C
+	public string Version; // 0x30
+
+	// Methods
+
+	// RVA: 0x9BF5E8 Offset: 0x9BF5E8 VA: 0x9BF5E8
+	public void DoBackwardCompatibilityValidation() { }
+
+	// RVA: 0x9BFC8C Offset: 0x9BFC8C VA: 0x9BFC8C
+	private static void .cctor() { }
+
+	[Preserve]
+	// RVA: 0x9BFC90 Offset: 0x9BFC90 VA: 0x9BFC90
+	public static void RegisterFormatter() { }
+
+	[Preserve]
+	// RVA: 0x9C03E8 Offset: 0x9C03E8 VA: 0x9C03E8
+	public static void Serialize(ref MemoryPackWriter writer, ref GameStateDto value) { }
+
+	[Preserve]
+	// RVA: 0x9C068C Offset: 0x9C068C VA: 0x9C068C
+	public static void Deserialize(ref MemoryPackReader reader, ref GameStateDto value) { }
+
+	// RVA: 0x9BF8A8 Offset: 0x9BF8A8 VA: 0x9BF8A8
+	public void .ctor() { }
+}
+
+// Namespace: GoldenCoast.Screens.MainMenu
+public class MainMenuScreen : BaseScreen // TypeDefIndex: 6802
+{
+	// Fields
+	[SerializeField]
+	private Button _newGameButton; // 0x10
+	[SerializeField]
+	private Button _continueButton; // 0x14
+	[SerializeField]
+	private Button _galleryButton; // 0x18
+	[SerializeField]
+	private Button _settingsButton; // 0x1C
+	[SerializeField]
+	private Button _exitButton; // 0x20
+	[SerializeField]
+	private PatreonLoginView _patreonLoginView; // 0x24
+	[SerializeField]
+	private Button _newsButton; // 0x28
+	private PatreonManager _patreonManager; // 0x2C
+	private ModalsManager _modalsManager; // 0x30
+	private Action _newGameButtonCallback; // 0x34
+	private Action _continueButtonCallback; // 0x38
+
+	// Methods
+
+	// RVA: 0x9BA35C Offset: 0x9BA35C VA: 0x9BA35C
+	public void Init(Action newGameButtonCallback, Action continueButtonCallback) { }
+
+	// RVA: 0x9C1818 Offset: 0x9C1818 VA: 0x9C1818 Slot: 7
+	protected override void OnInit(IContext context) { }
+
+	// RVA: 0x9C1BA4 Offset: 0x9C1BA4 VA: 0x9C1BA4
+	private void NewsButtonHandler() { }
+
+	// RVA: 0x9C1CB8 Offset: 0x9C1CB8 VA: 0x9C1CB8
+	private void NewGameButtonHandler() { }
+
+	// RVA: 0x9C1DB4 Offset: 0x9C1DB4 VA: 0x9C1DB4
+	private void ContinueButtonHandler() { }
+
+	// RVA: 0x9C1EB0 Offset: 0x9C1EB0 VA: 0x9C1EB0
+	private void GalleryButtonHandler() { }
+
+	// RVA: 0x9C1FC4 Offset: 0x9C1FC4 VA: 0x9C1FC4
+	private void SettingsButtonHandler() { }
+
+	// RVA: 0x9C20D8 Offset: 0x9C20D8 VA: 0x9C20D8
+	private void ExitButtonHandler() { }
+
+	// RVA: 0x9C21B4 Offset: 0x9C21B4 VA: 0x9C21B4 Slot: 8
+	protected override void OnShow() { }
+
+	// RVA: 0x9C21B8 Offset: 0x9C21B8 VA: 0x9C21B8 Slot: 9
+	protected override void OnHide() { }
+
+	// RVA: 0x9C21BC Offset: 0x9C21BC VA: 0x9C21BC
+	public void .ctor() { }
+}
+
+// Namespace: GoldenCoast.Screens.GameHud
+public class GameHudScreen : BaseScreen // TypeDefIndex: 6803
+{
+	// Fields
+	[SerializeField]
+	private string _bedroomLocationName; // 0x10
+	[SerializeField]
+	private string _worldMapLocationName; // 0x14
+	[SerializeField]
+	private Button _bedroomButton; // 0x18
+	[SerializeField]
+	private Button _worldMapButton; // 0x1C
+	[SerializeField]
+	private TextMeshProUGUI _locationNameText; // 0x20
+	[SerializeField]
+	private TimeView _timeView; // 0x24
+	[SerializeField]
+	private WalletView _walletView; // 0x28
+	[SerializeField]
+	private Button _phoneButton; // 0x2C
+	[SerializeField]
+	private Button _inventoryButton; // 0x30
+	[SerializeField]
+	private Button _menuButton; // 0x34
+	[SerializeField]
+	private BadgeNotification _phoneBadgeNotification; // 0x38
+	private LocationsManager _locationManager; // 0x3C
+	private TimeManager _timeManager; // 0x40
+	private ModalsManager _modalsManager; // 0x44
+	private ScriptExecutionController _scriptExecutionController; // 0x48
+	private bool _resetPhoneScreen; // 0x4C
+	private bool _timeSkipButtonIsInteractable; // 0x4D
+	private bool _exclusiveSequenceEnabled; // 0x4E
+
+	// Methods
+
+	// RVA: 0x9C21C4 Offset: 0x9C21C4 VA: 0x9C21C4 Slot: 7
+	protected override void OnInit(IContext context) { }
+
+	// RVA: 0x9C27DC Offset: 0x9C27DC VA: 0x9C27DC
+	private void ExclusiveSequenceStateChangedHandler(bool exclusiveSequenceEnabled) { }
+
+	// RVA: 0x9BCBCC Offset: 0x9BCBCC VA: 0x9BCBCC
+	public void SetBedroomButtonInteractable(bool isInteractable) { }
+
+	// RVA: 0x9BCC4C Offset: 0x9BCC4C VA: 0x9BCC4C
+	public void SetMapButtonInteractable(bool isInteractable) { }
+
+	// RVA: 0x9BCCB8 Offset: 0x9BCCB8 VA: 0x9BCCB8
+	public void SetTimeSkipButtonInteractable(bool isInteractable) { }
+
+	// RVA: 0x9C27E4 Offset: 0x9C27E4 VA: 0x9C27E4
+	private void RefreshTimeView() { }
+
+	// RVA: 0x9BCD14 Offset: 0x9BCD14 VA: 0x9BCD14
+	public void SetInventoryButtonInteractable(bool isInteractable) { }
+
+	// RVA: 0x9BD580 Offset: 0x9BD580 VA: 0x9BD580
+	public void ResetPhoneScreen() { }
+
+	// RVA: 0x9C282C Offset: 0x9C282C VA: 0x9C282C
+	private void RefreshLocationButton() { }
+
+	// RVA: 0x9C28DC Offset: 0x9C28DC VA: 0x9C28DC
+	private void RefreshLocation() { }
+
+	// RVA: 0x9C29B8 Offset: 0x9C29B8 VA: 0x9C29B8 Slot: 8
+	protected override void OnShow() { }
+
+	// RVA: 0x9C2A9C Offset: 0x9C2A9C VA: 0x9C2A9C Slot: 9
+	protected override void OnHide() { }
+
+	// RVA: 0x9C2B78 Offset: 0x9C2B78 VA: 0x9C2B78
+	private void BedroomButtonHandler() { }
+
+	// RVA: 0x9C2C78 Offset: 0x9C2C78 VA: 0x9C2C78
+	private void MapButtonHandler() { }
+
+	// RVA: 0x9C2D78 Offset: 0x9C2D78 VA: 0x9C2D78
+	private void PhoneButtonHandler() { }
+
+	// RVA: 0x9C2EE4 Offset: 0x9C2EE4 VA: 0x9C2EE4
+	private void InventoryButtonHandler() { }
+
+	// RVA: 0x9C2FF8 Offset: 0x9C2FF8 VA: 0x9C2FF8
+	private void MenuButtonHandler() { }
+
+	// RVA: 0x9C310C Offset: 0x9C310C VA: 0x9C310C
+	public void .ctor() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9C318C Offset: 0x9C318C VA: 0x9C318C
+	private void <PhoneButtonHandler>b__32_0(PhoneModal modal) { }
+}
+
+// Namespace: Framework
+public class AppStateManager // TypeDefIndex: 6804
+{
+	// Fields
+	[CompilerGenerated]
+	private bool <IsGameInProcess>k__BackingField; // 0x8
+
+	// Properties
+	public bool IsGameInProcess { get; set; }
+
+	// Methods
+
+	[CompilerGenerated]
+	// RVA: 0x9C31CC Offset: 0x9C31CC VA: 0x9C31CC
+	public bool get_IsGameInProcess() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9C31D4 Offset: 0x9C31D4 VA: 0x9C31D4
+	private void set_IsGameInProcess(bool value) { }
+
+	// RVA: 0x9BA068 Offset: 0x9BA068 VA: 0x9BA068
+	public void SetGameInProcess(bool gameInProcess) { }
+
+	// RVA: 0x9B9B3C Offset: 0x9B9B3C VA: 0x9B9B3C
+	public void .ctor() { }
+}
+
+// Namespace: Framework
+public class CameraManager : MonoBehaviour, IContextInitializable // TypeDefIndex: 6805
+{
+	// Fields
+	[SerializeField]
+	private Camera _mainCamera; // 0x10
+
+	// Methods
+
+	// RVA: 0x9C31DC Offset: 0x9C31DC VA: 0x9C31DC Slot: 4
+	public void Init(IContext context) { }
+
+	// RVA: 0x9ABED8 Offset: 0x9ABED8 VA: 0x9ABED8
+	public void EnableMainCamera(bool enable) { }
+
+	// RVA: 0x9C3288 Offset: 0x9C3288 VA: 0x9C3288
+	public void .ctor() { }
+}
+
+// Namespace: Framework
+public class OstPlayer : MonoBehaviour // TypeDefIndex: 6806
+{
+	// Fields
+	[SerializeField]
+	private Sound _dayOst; // 0x10
+	[SerializeField]
+	private Sound _nightOst; // 0x14
+	private bool _currentlyPlayingDayOst; // 0x18
+
+	// Methods
+
+	// RVA: 0x9C3290 Offset: 0x9C3290 VA: 0x9C3290
+	private void Start() { }
+
+	// RVA: 0x9BC998 Offset: 0x9BC998 VA: 0x9BC998
+	public void PlayDayOst() { }
+
+	// RVA: 0x9BC9D0 Offset: 0x9BC9D0 VA: 0x9BC9D0
+	public void PlayNightOst() { }
+
+	// RVA: 0x9C32B0 Offset: 0x9C32B0 VA: 0x9C32B0
+	public void .ctor() { }
+}
+
+// Namespace: 
+[Preserve]
+private sealed class ProgressDto.ProgressDtoFormatter : MemoryPackFormatter<ProgressDto> // TypeDefIndex: 6807
+{
+	// Methods
+
+	[Preserve]
+	// RVA: 0x9C44F0 Offset: 0x9C44F0 VA: 0x9C44F0 Slot: 8
+	public override void Serialize(ref MemoryPackWriter writer, ref ProgressDto value) { }
+
+	[Preserve]
+	// RVA: 0x9C455C Offset: 0x9C455C VA: 0x9C455C Slot: 9
+	public override void Deserialize(ref MemoryPackReader reader, ref ProgressDto value) { }
+
+	// RVA: 0x9C3950 Offset: 0x9C3950 VA: 0x9C3950
+	public void .ctor() { }
+}
+
+// Namespace: Framework.Progression
+public class ProgressDto : IMemoryPackable<ProgressDto>, IMemoryPackFormatterRegister // TypeDefIndex: 6808
+{
+	// Fields
+	public string LastVisitedVersion; // 0x8
+	public Dictionary<string, List<string>> UnlockedConfigEntries; // 0xC
+	public List<string> UnlockedEntries; // 0x10
+	public List<string> CompletedTutorials; // 0x14
+
+	// Methods
+
+	// RVA: 0x9C32B8 Offset: 0x9C32B8 VA: 0x9C32B8
+	public void Validate() { }
+
+	// RVA: 0x9C33E4 Offset: 0x9C33E4 VA: 0x9C33E4
+	public static ProgressDto GetDefault() { }
+
+	// RVA: 0x9C353C Offset: 0x9C353C VA: 0x9C353C
+	private static void .cctor() { }
+
+	[Preserve]
+	// RVA: 0x9C3540 Offset: 0x9C3540 VA: 0x9C3540
+	public static void RegisterFormatter() { }
+
+	[Preserve]
+	// RVA: 0x9C39A4 Offset: 0x9C39A4 VA: 0x9C39A4
+	public static void Serialize(ref MemoryPackWriter writer, ref ProgressDto value) { }
+
+	[Preserve]
+	// RVA: 0x9C3BE8 Offset: 0x9C3BE8 VA: 0x9C3BE8
+	public static void Deserialize(ref MemoryPackReader reader, ref ProgressDto value) { }
+
+	// RVA: 0x9C3534 Offset: 0x9C3534 VA: 0x9C3534
+	public void .ctor() { }
+}
+
+// Namespace: Framework.Progression
+public class ProgressManager : IContextInitializable // TypeDefIndex: 6809
+{
+	// Fields
+	private const string ProgressDtoFileName = "meta_progress.save";
+	private ProtocolDataLoader _protocolDataLoader; // 0x8
+	private NotificationsManager _notificationsManager; // 0xC
+	private ProgressDto _progressDto; // 0x10
+
+	// Methods
+
+	// RVA: 0x9C45C8 Offset: 0x9C45C8 VA: 0x9C45C8 Slot: 4
+	public void Init(IContext context) { }
+
+	// RVA: 0x9BE94C Offset: 0x9BE94C VA: 0x9BE94C
+	public void Unlock(string uid) { }
+
+	// RVA: -1 Offset: -1
+	public void ResetUnlock<T>() { }
+	/* GenericInstMethod :
+	|
+	|-RVA: 0xB2BBE4 Offset: 0xB2BBE4 VA: 0xB2BBE4
+	|-ProgressManager.ResetUnlock<object>
+	*/
+
+	// RVA: 0x9AC7FC Offset: 0x9AC7FC VA: 0x9AC7FC
+	public void Unlock(ScriptableObjectConfig config, bool silent = False) { }
+
+	// RVA: 0x9C4810 Offset: 0x9C4810 VA: 0x9C4810
+	public bool IsUnlocked(ScriptableObjectConfig config) { }
+
+	// RVA: 0x9AE800 Offset: 0x9AE800 VA: 0x9AE800
+	public bool IsTutorialCompleted(string uid) { }
+
+	// RVA: 0x9AE8B0 Offset: 0x9AE8B0 VA: 0x9AE8B0
+	public void CompleteTutorial(string uid) { }
+
+	// RVA: 0x9AE9CC Offset: 0x9AE9CC VA: 0x9AE9CC
+	public void SaveProgress() { }
+
+	// RVA: 0x9B9A30 Offset: 0x9B9A30 VA: 0x9B9A30
+	public bool IsFirstVisitOfNewVersion() { }
+
+	// RVA: 0x9B9AB8 Offset: 0x9B9AB8 VA: 0x9B9AB8
+	public void RegisterLastVisitedVersion() { }
+
+	// RVA: 0x9B9B44 Offset: 0x9B9B44 VA: 0x9B9B44
+	public void .ctor() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class ChoiceOptionViewFactoryPatreon.<>c__DisplayClass7_0 // TypeDefIndex: 6810
+{
+	// Fields
+	public string patreonTier; // 0x8
+
+	// Methods
+
+	// RVA: 0x9C5058 Offset: 0x9C5058 VA: 0x9C5058
+	public void .ctor() { }
+
+	// RVA: 0x9C5068 Offset: 0x9C5068 VA: 0x9C5068
+	internal void <ShowPatreonModal>b__0(PatreonModal modal) { }
+}
+
+// Namespace: Framework.Novel
+public class ChoiceOptionViewFactoryPatreon : ChoiceOptionViewFactoryBase // TypeDefIndex: 6811
+{
+	// Fields
+	[SerializeField]
+	private GameObject _patreonOptionViewPrefab; // 0x10
+	private PatreonManager _patreonManager; // 0x14
+	private ModalsManager _modalsManager; // 0x18
+
+	// Methods
+
+	// RVA: 0x9C4974 Offset: 0x9C4974 VA: 0x9C4974 Slot: 4
+	public override void Init(IContext context, ChoiceOptionViewFactory choiceOptionViewFactory) { }
+
+	// RVA: 0x9C4B80 Offset: 0x9C4B80 VA: 0x9C4B80
+	private IChoiceOptionView CreateOptionView() { }
+
+	// RVA: 0x9C4E28 Offset: 0x9C4E28 VA: 0x9C4E28
+	private Sprite GetPatreonIcon(string patreonTier) { }
+
+	// RVA: 0x9C4E68 Offset: 0x9C4E68 VA: 0x9C4E68
+	private bool IsAvailable(string patreonTier) { }
+
+	// RVA: 0x9C4F54 Offset: 0x9C4F54 VA: 0x9C4F54
+	private void ShowPatreonModal(string patreonTier) { }
+
+	// RVA: 0x9C5060 Offset: 0x9C5060 VA: 0x9C5060
+	public void .ctor() { }
+}
+
+// Namespace: Framework.Novel
+public class ChoiceOptionViewPatreon : MonoBehaviour, IChoiceOptionView // TypeDefIndex: 6812
+{
+	// Fields
+	[SerializeField]
+	private TextMeshProUGUI _choiceText; // 0x10
+	[SerializeField]
+	private Button _button; // 0x14
+	[SerializeField]
+	private Image _patreonIcon; // 0x18
+	private Func<string, Sprite> _getPatreonIconDelegate; // 0x1C
+	private Func<string, bool> _isAvailableDelegate; // 0x20
+	private Action<string> _notAvailableCallback; // 0x24
+	private ChoiceOption _choiceOption; // 0x28
+	private Action<ChoiceOption> _selectCallback; // 0x2C
+
+	// Methods
+
+	// RVA: 0x9C4D78 Offset: 0x9C4D78 VA: 0x9C4D78
+	public void Init(Func<string, Sprite> getPatreonIconDelegate, Func<string, bool> isAvailableDelegate, Action<string> notAvailableCallback) { }
+
+	// RVA: 0x9C5094 Offset: 0x9C5094 VA: 0x9C5094 Slot: 4
+	public void Setup(ChoiceOption choiceOption, Action<ChoiceOption> selectCallback) { }
+
+	// RVA: 0x9C5130 Offset: 0x9C5130 VA: 0x9C5130
+	private void ButtonHandler() { }
+
+	// RVA: 0x9C51D8 Offset: 0x9C51D8 VA: 0x9C51D8
+	public void .ctor() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+[Serializable]
+private sealed class PhoneScriptPlayerView.<>c // TypeDefIndex: 6813
+{
+	// Fields
+	public static readonly PhoneScriptPlayerView.<>c <>9; // 0x0
+	public static Action<PhoneModal> <>9__8_0; // 0x4
+
+	// Methods
+
+	// RVA: 0x9C5AAC Offset: 0x9C5AAC VA: 0x9C5AAC
+	private static void .cctor() { }
+
+	// RVA: 0x9C5B10 Offset: 0x9C5B10 VA: 0x9C5B10
+	public void .ctor() { }
+
+	// RVA: 0x9C5B18 Offset: 0x9C5B18 VA: 0x9C5B18
+	internal void <Show>b__8_0(PhoneModal modal) { }
+}
+
+// Namespace: Framework.Novel
+public class PhoneScriptPlayerView : IScriptPlayerView, IContextInitializable // TypeDefIndex: 6814
+{
+	// Fields
+	private ModalsManager _modalsManager; // 0x8
+	private SpineCharactersProvider _spineCharactersProvider; // 0xC
+	private IScriptPlayerView _fallbackScriptPlayerView; // 0x10
+	private PhoneModal _phoneModal; // 0x14
+	private string _nextMessageCharacterUid; // 0x18
+
+	// Methods
+
+	// RVA: 0x9BCA08 Offset: 0x9BCA08 VA: 0x9BCA08 Slot: 20
+	public void Init(IContext context) { }
+
+	// RVA: 0x9C51E0 Offset: 0x9C51E0 VA: 0x9C51E0
+	public void SetupFallbackScriptPlayerView(IScriptPlayerView scriptPlayerView) { }
+
+	// RVA: 0x9C51E8 Offset: 0x9C51E8 VA: 0x9C51E8 Slot: 4
+	public void SetupInputRegisteredCallback(Action inputRegisteredCallback) { }
+
+	// RVA: 0x9C51EC Offset: 0x9C51EC VA: 0x9C51EC Slot: 5
+	public void Show() { }
+
+	// RVA: 0x9C531C Offset: 0x9C531C VA: 0x9C531C Slot: 6
+	public void ResetToInit() { }
+
+	// RVA: 0x9C5440 Offset: 0x9C5440 VA: 0x9C5440 Slot: 7
+	public void SetName(string characterName) { }
+
+	// RVA: 0x9C5514 Offset: 0x9C5514 VA: 0x9C5514 Slot: 8
+	public void SetText(string text) { }
+
+	// RVA: 0x9C568C Offset: 0x9C568C VA: 0x9C568C Slot: 9
+	public void SetChoice(List<ChoiceOption> choiceOptions, Action<ChoiceOption> choiceOptionSelectedCallback) { }
+
+	// RVA: 0x9C5754 Offset: 0x9C5754 VA: 0x9C5754 Slot: 10
+	public void SetDoubleChoice(string choiceTitle, string choiceText, ChoiceOption choiceOption1, ChoiceOption choiceOption2, Action<ChoiceOption> choiceOptionSelectedCallback) { }
+
+	// RVA: 0x9C5840 Offset: 0x9C5840 VA: 0x9C5840 Slot: 12
+	public void Animate(string objectName, List<string> animationNames) { }
+
+	// RVA: 0x9C5884 Offset: 0x9C5884 VA: 0x9C5884 Slot: 13
+	public void SetSkin(string objectName, List<string> skinNames) { }
+
+	// RVA: 0x9C58C8 Offset: 0x9C58C8 VA: 0x9C58C8 Slot: 14
+	public void SetDirection(string objectName, ScriptObjectDirection direction) { }
+
+	// RVA: 0x9C590C Offset: 0x9C590C VA: 0x9C590C Slot: 15
+	public void SetSize(string objectName, NullableVector2 size, float time) { }
+
+	// RVA: 0x9C5950 Offset: 0x9C5950 VA: 0x9C5950 Slot: 16
+	public void SetPosition(string objectName, NullableVector2 normalizedPosition, float time) { }
+
+	// RVA: 0x9C5994 Offset: 0x9C5994 VA: 0x9C5994 Slot: 17
+	public void SetSortOrder(string objectName, int sortOrder) { }
+
+	// RVA: 0x9C59D8 Offset: 0x9C59D8 VA: 0x9C59D8 Slot: 11
+	public void SetBackground(string backgroundName) { }
+
+	// RVA: 0x9C5A1C Offset: 0x9C5A1C VA: 0x9C5A1C Slot: 18
+	public void ShowObject(string objectName, out float duration) { }
+
+	// RVA: 0x9C5A68 Offset: 0x9C5A68 VA: 0x9C5A68 Slot: 19
+	public void HideObject(string objectName, float actionTime) { }
+
+	// RVA: 0x9BC93C Offset: 0x9BC93C VA: 0x9BC93C
+	public void .ctor() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class ScriptExecutionController.<>c__DisplayClass26_0 // TypeDefIndex: 6815
+{
+	// Fields
+	public Action<ScriptFinishType> scriptFinishedCallback; // 0x8
+	public ScriptExecutionController <>4__this; // 0xC
+
+	// Methods
+
+	// RVA: 0x9C69E0 Offset: 0x9C69E0 VA: 0x9C69E0
+	public void .ctor() { }
+
+	// RVA: 0x9C7C18 Offset: 0x9C7C18 VA: 0x9C7C18
+	internal void <PlayScript>b__0(ScriptFinishType finishType) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class ScriptExecutionController.<>c__DisplayClass27_0 // TypeDefIndex: 6816
+{
+	// Fields
+	public Action<ScriptFinishType> scriptFinishedCallback; // 0x8
+	public ScriptExecutionController <>4__this; // 0xC
+
+	// Methods
+
+	// RVA: 0x9C6B04 Offset: 0x9C6B04 VA: 0x9C6B04
+	public void .ctor() { }
+
+	// RVA: 0x9C7C80 Offset: 0x9C7C80 VA: 0x9C7C80
+	internal void <PlayScript>b__0(ScriptFinishType finishType) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class ScriptExecutionController.<>c__DisplayClass33_0 // TypeDefIndex: 6817
+{
+	// Fields
+	public ScriptExecutionController <>4__this; // 0x8
+	public Sequence sequence; // 0xC
+
+	// Methods
+
+	// RVA: 0x9C7AC0 Offset: 0x9C7AC0 VA: 0x9C7AC0
+	public void .ctor() { }
+
+	// RVA: 0x9C7AC8 Offset: 0x9C7AC8 VA: 0x9C7AC8
+	internal void <TryToStartNarrativeBlockScript>g__ScriptFinishedHandler|0(ScriptFinishType scriptFinishType) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class ScriptExecutionController.<>c__DisplayClass34_0 // TypeDefIndex: 6818
+{
+	// Fields
+	public ScriptExecutionController <>4__this; // 0x8
+	public Sequence sequence; // 0xC
+	public NarrativeBlockConfig narrativeBlock; // 0x10
+
+	// Methods
+
+	// RVA: 0x9C7B14 Offset: 0x9C7B14 VA: 0x9C7B14
+	public void .ctor() { }
+
+	// RVA: 0x9C7CE8 Offset: 0x9C7CE8 VA: 0x9C7CE8
+	internal void <ExecuteNarrativeBlockCompleteActions>b__0(ScriptFinishType _) { }
+}
+
+// Namespace: Framework.Novel
+public class ScriptExecutionController : IContextInitializable // TypeDefIndex: 6819
+{
+	// Fields
+	private SequencesManager _sequencesManager; // 0x8
+	private ScriptPlayerController _scriptPlayerController; // 0xC
+	private ScriptParser _scriptParser; // 0x10
+	private TimeManager _timeManager; // 0x14
+	private LocationsManager _locationsManager; // 0x18
+	private NotificationsManager _notificationsManager; // 0x1C
+	private Action _allSequencesCompletedCallback; // 0x20
+	private Action _autoSaveRequestCallback; // 0x24
+	private Sequence _exclusiveSequence; // 0x28
+	private string _clickedLocationObject; // 0x2C
+	private bool _scriptInProgress; // 0x30
+	[CompilerGenerated]
+	private Action<bool> ExclusiveSequenceStateChanged; // 0x34
+	[CompilerGenerated]
+	private readonly List<Sequence> <ReadyForExternalStartSequences>k__BackingField; // 0x38
+	[CompilerGenerated]
+	private Sequence <CurrentScriptPlayingSequence>k__BackingField; // 0x3C
+
+	// Properties
+	public List<Sequence> ReadyForExternalStartSequences { get; }
+	public Sequence CurrentScriptPlayingSequence { get; set; }
+
+	// Methods
+
+	[CompilerGenerated]
+	// RVA: 0x9C272C Offset: 0x9C272C VA: 0x9C272C
+	public void add_ExclusiveSequenceStateChanged(Action<bool> value) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9C5B74 Offset: 0x9C5B74 VA: 0x9C5B74
+	public void remove_ExclusiveSequenceStateChanged(Action<bool> value) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9C5C24 Offset: 0x9C5C24 VA: 0x9C5C24
+	public List<Sequence> get_ReadyForExternalStartSequences() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9C5C2C Offset: 0x9C5C2C VA: 0x9C5C2C
+	public Sequence get_CurrentScriptPlayingSequence() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9C5C34 Offset: 0x9C5C34 VA: 0x9C5C34
+	private void set_CurrentScriptPlayingSequence(Sequence value) { }
+
+	// RVA: 0x9C5C3C Offset: 0x9C5C3C VA: 0x9C5C3C Slot: 4
+	public void Init(IContext context) { }
+
+	// RVA: 0x9BD58C Offset: 0x9BD58C VA: 0x9BD58C
+	public void Setup(Action allSequencesCompletedCallback, Action autoSaveRequestCallback) { }
+
+	// RVA: 0x9C630C Offset: 0x9C630C VA: 0x9C630C
+	private void RestoreExclusiveSequence() { }
+
+	// RVA: 0x9BEE08 Offset: 0x9BEE08 VA: 0x9BEE08
+	public void PlayStandaloneScript(Script script) { }
+
+	// RVA: 0x9C67E4 Offset: 0x9C67E4 VA: 0x9C67E4
+	public void ExternalStartSequenceBlock(Sequence sequence) { }
+
+	// RVA: 0x9C66C8 Offset: 0x9C66C8 VA: 0x9C66C8
+	private void PlayScript(string scriptUid, ScriptPlayMode scriptPlayMode, Action<ScriptFinishType> scriptFinishedCallback) { }
+
+	// RVA: 0x9C69E8 Offset: 0x9C69E8 VA: 0x9C69E8
+	private void PlayScript(Script script, ScriptPlayMode scriptPlayMode, Action<ScriptFinishType> scriptFinishedCallback) { }
+
+	// RVA: 0x9C6B0C Offset: 0x9C6B0C VA: 0x9C6B0C
+	private void LocationObjectClickHandler(LocationObject locationObject) { }
+
+	// RVA: 0x9C6DE0 Offset: 0x9C6DE0 VA: 0x9C6DE0
+	private void NotScheduledLocationButtonHandler(LocationButton locationButton) { }
+
+	// RVA: 0x9BD660 Offset: 0x9BD660 VA: 0x9BD660
+	public void ProcessSequences() { }
+
+	// RVA: 0x9C61D0 Offset: 0x9C61D0 VA: 0x9C61D0
+	private void SetExclusiveSequence(Sequence sequence) { }
+
+	// RVA: 0x9C7A48 Offset: 0x9C7A48 VA: 0x9C7A48
+	private bool IsStartConditionSatisfied(Sequence sequence) { }
+
+	// RVA: 0x9C67EC Offset: 0x9C67EC VA: 0x9C67EC
+	private bool TryToStartNarrativeBlockScript(Sequence sequence, bool externalStart = False) { }
+
+	// RVA: 0x9C7004 Offset: 0x9C7004 VA: 0x9C7004
+	private void ExecuteNarrativeBlockCompleteActions(Sequence sequence) { }
+
+	// RVA: 0x9BC8B0 Offset: 0x9BC8B0 VA: 0x9BC8B0
+	public void .ctor() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9C7528 Offset: 0x9C7528 VA: 0x9C7528
+	private void <ProcessSequences>g__RefreshExternalStartSequences|30_0() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9C7B1C Offset: 0x9C7B1C VA: 0x9C7B1C
+	private void <SetExclusiveSequence>b__31_0() { }
+}
+
+// Namespace: Framework.Novel.Modals.Phone
+public class MessageView : MonoBehaviour // TypeDefIndex: 6820
+{
+	// Fields
+	[SerializeField]
+	private TextMeshProUGUI _text; // 0x10
+	[SerializeField]
+	private AddressableImage _image; // 0x14
+	[SerializeField]
+	private RectTransform _imageRectTransform; // 0x18
+	[SerializeField]
+	private LayoutElement _imageLayoutElement; // 0x1C
+	private float _aspectRatio; // 0x20
+	private bool _imageAspectRatioUpdateNeeded; // 0x24
+
+	// Methods
+
+	// RVA: 0x9C7F68 Offset: 0x9C7F68 VA: 0x9C7F68
+	private void Awake() { }
+
+	// RVA: 0x9C7FF4 Offset: 0x9C7FF4 VA: 0x9C7FF4
+	public void SetupText(string text) { }
+
+	// RVA: 0x9C8068 Offset: 0x9C8068 VA: 0x9C8068
+	public void SetupImage(string imageName) { }
+
+	// RVA: 0x9C8148 Offset: 0x9C8148 VA: 0x9C8148
+	private void Update() { }
+
+	// RVA: 0x9C81CC Offset: 0x9C81CC VA: 0x9C81CC
+	public void .ctor() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9C81D4 Offset: 0x9C81D4 VA: 0x9C81D4
+	private void <SetupImage>b__8_0(Sprite sprite) { }
+}
+
+// Namespace: Framework.Novel.Modals.Phone
+public class MessengerContactView : MonoBehaviour // TypeDefIndex: 6821
+{
+	// Fields
+	[SerializeField]
+	private Button _button; // 0x10
+	[SerializeField]
+	private TextMeshProUGUI _name; // 0x14
+	[SerializeField]
+	private TextMeshProUGUI _messageLine; // 0x18
+	[SerializeField]
+	private Image _thumbnail; // 0x1C
+	private Sequence _sequence; // 0x20
+	private Action<Sequence> _buttonCallback; // 0x24
+
+	// Methods
+
+	// RVA: 0x9C9EF0 Offset: 0x9C9EF0 VA: 0x9C9EF0
+	private void Start() { }
+
+	// RVA: 0x9C9F88 Offset: 0x9C9F88 VA: 0x9C9F88
+	public void Setup(Sequence sequence, Action<Sequence> buttonCallback) { }
+
+	// RVA: 0x9CA074 Offset: 0x9CA074 VA: 0x9CA074
+	private void ButtonHandler() { }
+
+	// RVA: 0x9CA098 Offset: 0x9CA098 VA: 0x9CA098
+	public void .ctor() { }
+}
+
+// Namespace: Framework.Novel.Modals.Phone
+public class MessengerNotificationSource : NotificationSource // TypeDefIndex: 6822
+{
+	// Fields
+	private readonly Dictionary<Sequence, int> _lastNotifiedBlocksBySequence; // 0x20
+	private readonly List<Sequence> _cacheList; // 0x24
+	private NotificationsManager _notificationsManager; // 0x28
+
+	// Methods
+
+	// RVA: 0x9CA0A0 Offset: 0x9CA0A0 VA: 0x9CA0A0
+	public void .ctor(NotificationsManager notificationManager) { }
+
+	// RVA: 0x9CA1AC Offset: 0x9CA1AC VA: 0x9CA1AC
+	public void SetupSequences(List<Sequence> sequences) { }
+
+	// RVA: 0x9CA8D4 Offset: 0x9CA8D4 VA: 0x9CA8D4
+	private void PushNotification(Sequence sequence) { }
+
+	// RVA: 0x9CA9A4 Offset: 0x9CA9A4 VA: 0x9CA9A4 Slot: 4
+	protected override void OnReset() { }
+}
+
+// Namespace: Framework.Novel.Modals.Phone
+public class MessengerScreen : PhoneScreen // TypeDefIndex: 6823
+{
+	// Fields
+	[SerializeField]
+	private GameObject _contactsHolder; // 0x1C
+	[SerializeField]
+	private Transform _contactsRoot; // 0x20
+	[SerializeField]
+	private MessengerContactView _contactViewPrefab; // 0x24
+	[SerializeField]
+	private GameObject _messagesHolder; // 0x28
+	[SerializeField]
+	private Transform _messagesRoot; // 0x2C
+	[SerializeField]
+	private Image _activeContactThumbnail; // 0x30
+	[SerializeField]
+	private TextMeshProUGUI _activeContactName; // 0x34
+	[SerializeField]
+	private Gradient2 _backgroundGradient; // 0x38
+	[SerializeField]
+	private MessageView _localMessagePrefab; // 0x3C
+	[SerializeField]
+	private MessageView _remoteMessagePrefab; // 0x40
+	private ScriptExecutionController _scriptExecutionController; // 0x44
+	private bool _contactsScreen; // 0x48
+
+	// Methods
+
+	// RVA: 0x9CAA08 Offset: 0x9CAA08 VA: 0x9CAA08
+	public void Init(ScriptExecutionController scriptExecutionController) { }
+
+	// RVA: 0x9CAA10 Offset: 0x9CAA10 VA: 0x9CAA10
+	public void ShowContactsScreen() { }
+
+	// RVA: 0x9CACF0 Offset: 0x9CACF0 VA: 0x9CACF0
+	public void ShowMessagesScreen() { }
+
+	// RVA: 0x9CACFC Offset: 0x9CACFC VA: 0x9CACFC
+	public void ShowMessageText(string message, bool local) { }
+
+	// RVA: 0x9CADD0 Offset: 0x9CADD0 VA: 0x9CADD0
+	public void ShowMessageImage(string imageName, bool local) { }
+
+	// RVA: 0x9CAD30 Offset: 0x9CAD30 VA: 0x9CAD30
+	private MessageView GetMessageView(bool local) { }
+
+	// RVA: 0x9CAE04 Offset: 0x9CAE04 VA: 0x9CAE04 Slot: 4
+	protected override void OnShow() { }
+
+	// RVA: 0x9CAE08 Offset: 0x9CAE08 VA: 0x9CAE08 Slot: 5
+	protected override void OnHide() { }
+
+	// RVA: 0x9CAA1C Offset: 0x9CAA1C VA: 0x9CAA1C
+	private void RefreshCurrentScreen() { }
+
+	// RVA: 0x9CAE0C Offset: 0x9CAE0C VA: 0x9CAE0C
+	private void ContactButtonHandler(Sequence sequence) { }
+
+	// RVA: 0x9CAE38 Offset: 0x9CAE38 VA: 0x9CAE38
+	public void .ctor() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9CAE50 Offset: 0x9CAE50 VA: 0x9CAE50
+	private void <RefreshCurrentScreen>b__20_0(Sequence sequence, MessengerContactView view) { }
+}
+
+// Namespace: 
+public enum PhoneModal.Screen // TypeDefIndex: 6824
+{
+	// Fields
+	public int value__; // 0x0
+	public const PhoneModal.Screen Home = 0;
+	public const PhoneModal.Screen Tasks = 1;
+	public const PhoneModal.Screen Messenger = 2;
+}
+
+// Namespace: Framework.Novel.Modals.Phone
+public class PhoneModal : BaseModal // TypeDefIndex: 6825
+{
+	// Fields
+	[SerializeField]
+	private GameObject _homeScreenHolder; // 0x20
+	[SerializeField]
+	private Button _tasksButton; // 0x24
+	[SerializeField]
+	private Button _messengerButton; // 0x28
+	[SerializeField]
+	private TasksScreen _tasksScreen; // 0x2C
+	[SerializeField]
+	private MessengerScreen _messengerScreen; // 0x30
+	[SerializeField]
+	private BadgeNotification _messengerBadgeNotification; // 0x34
+	private PhoneModal.Screen _currentScreen; // 0x38
+
+	// Properties
+	public MessengerScreen MessengerScreen { get; }
+
+	// Methods
+
+	// RVA: 0x9CAEF8 Offset: 0x9CAEF8 VA: 0x9CAEF8
+	public MessengerScreen get_MessengerScreen() { }
+
+	// RVA: 0x9CAF00 Offset: 0x9CAF00 VA: 0x9CAF00 Slot: 9
+	protected override void OnInit(IContext context) { }
+
+	// RVA: 0x9CB3A0 Offset: 0x9CB3A0 VA: 0x9CB3A0
+	public void ShowScreen(PhoneModal.Screen screen) { }
+
+	// RVA: 0x9CB4B4 Offset: 0x9CB4B4 VA: 0x9CB4B4 Slot: 10
+	protected override void OnShow() { }
+
+	// RVA: 0x9CB4B8 Offset: 0x9CB4B8 VA: 0x9CB4B8 Slot: 11
+	protected override void OnHide() { }
+
+	// RVA: 0x9CB3A8 Offset: 0x9CB3A8 VA: 0x9CB3A8
+	private void RefreshCurrentScreen() { }
+
+	// RVA: 0x9CB560 Offset: 0x9CB560 VA: 0x9CB560
+	private void BackButtonHandler() { }
+
+	// RVA: 0x9CB56C Offset: 0x9CB56C VA: 0x9CB56C
+	private void TasksButtonHandler() { }
+
+	// RVA: 0x9CB578 Offset: 0x9CB578 VA: 0x9CB578
+	private void MessengerButtonHandler() { }
+
+	// RVA: 0x9CB584 Offset: 0x9CB584 VA: 0x9CB584
+	public void .ctor() { }
+}
+
+// Namespace: Framework.Novel.Modals.Phone
+public class PhoneNotificationSource : NotificationSource // TypeDefIndex: 6826
+{
+	// Methods
+
+	// RVA: 0x9CB5EC Offset: 0x9CB5EC VA: 0x9CB5EC
+	public void .ctor() { }
+
+	// RVA: 0x9CB648 Offset: 0x9CB648 VA: 0x9CB648 Slot: 4
+	protected override void OnReset() { }
+}
+
+// Namespace: Framework.Novel.Modals.Phone
+public abstract class PhoneScreen : MonoBehaviour // TypeDefIndex: 6827
+{
+	// Fields
+	[SerializeField]
+	private GameObject _holder; // 0x10
+	[SerializeField]
+	private Button _backButton; // 0x14
+	private Action _backButtonCallback; // 0x18
+
+	// Methods
+
+	// RVA: 0x9CB64C Offset: 0x9CB64C VA: 0x9CB64C
+	private void Start() { }
+
+	// RVA: 0x9CB6E4 Offset: 0x9CB6E4 VA: 0x9CB6E4
+	public void SetupBackButton(Action backButtonCallback) { }
+
+	// RVA: 0x9CB6EC Offset: 0x9CB6EC VA: 0x9CB6EC
+	private void BackButtonHandler() { }
+
+	// RVA: 0x9CB520 Offset: 0x9CB520 VA: 0x9CB520
+	public void Show() { }
+
+	// RVA: 0x9CB4E0 Offset: 0x9CB4E0 VA: 0x9CB4E0
+	public void Hide() { }
+
+	// RVA: -1 Offset: -1 Slot: 4
+	protected abstract void OnShow();
+
+	// RVA: -1 Offset: -1 Slot: 5
+	protected abstract void OnHide();
+
+	// RVA: 0x9CAE48 Offset: 0x9CAE48 VA: 0x9CAE48
+	protected void .ctor() { }
+}
+
+// Namespace: Framework.Novel.Modals.Phone
+public class PhoneTaskView : MonoBehaviour // TypeDefIndex: 6828
+{
+	// Fields
+	[SerializeField]
+	private TextMeshProUGUI _name; // 0x10
+	[SerializeField]
+	private TextMeshProUGUI _description; // 0x14
+	[SerializeField]
+	private Image _thumbnail; // 0x18
+	[SerializeField]
+	private GameObject _heartsHolder; // 0x1C
+	[SerializeField]
+	private TextMeshProUGUI _heartsNumber; // 0x20
+	[SerializeField]
+	private GameObject[] _nonDiscoveredHolders; // 0x24
+	[SerializeField]
+	private GameObject[] _discoveredHolders; // 0x28
+	[SerializeField]
+	private GameObject[] _nonCompletedHolders; // 0x2C
+	[SerializeField]
+	private GameObject[] _completedHolders; // 0x30
+	private bool _isDiscovered; // 0x34
+
+	// Methods
+
+	// RVA: 0x9CB714 Offset: 0x9CB714 VA: 0x9CB714
+	public void Setup(Sequence sequence) { }
+
+	// RVA: 0x9CB888 Offset: 0x9CB888 VA: 0x9CB888
+	public void SetupHearts(int heartsNumber) { }
+
+	// RVA: 0x9CB904 Offset: 0x9CB904 VA: 0x9CB904
+	public void .ctor() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+[Serializable]
+private sealed class TasksScreen.<>c // TypeDefIndex: 6829
+{
+	// Fields
+	public static readonly TasksScreen.<>c <>9; // 0x0
+	public static Func<Sequence, bool> <>9__5_0; // 0x4
+	public static Func<Sequence, bool> <>9__5_1; // 0x8
+	public static Func<Sequence, int> <>9__5_2; // 0xC
+
+	// Methods
+
+	// RVA: 0x9CBDA4 Offset: 0x9CBDA4 VA: 0x9CBDA4
+	private static void .cctor() { }
+
+	// RVA: 0x9CBE08 Offset: 0x9CBE08 VA: 0x9CBE08
+	public void .ctor() { }
+
+	// RVA: 0x9CBE10 Offset: 0x9CBE10 VA: 0x9CBE10
+	internal bool <OnShow>b__5_0(Sequence x) { }
+
+	// RVA: 0x9CBE34 Offset: 0x9CBE34 VA: 0x9CBE34
+	internal bool <OnShow>b__5_1(Sequence x) { }
+
+	// RVA: 0x9CBE50 Offset: 0x9CBE50 VA: 0x9CBE50
+	internal int <OnShow>b__5_2(Sequence x) { }
+}
+
+// Namespace: Framework.Novel.Modals.Phone
+public class TasksScreen : PhoneScreen // TypeDefIndex: 6830
+{
+	// Fields
+	[SerializeField]
+	private Transform _root; // 0x1C
+	[SerializeField]
+	private PhoneTaskView _taskViewPrefab; // 0x20
+	private SequencesManager _sequencesManager; // 0x24
+	private CharacterHeartsManager _characterHeartsManager; // 0x28
+
+	// Methods
+
+	// RVA: 0x9CB394 Offset: 0x9CB394 VA: 0x9CB394
+	public void Init(SequencesManager sequencesManager, CharacterHeartsManager characterHeartsManager) { }
+
+	// RVA: 0x9CB90C Offset: 0x9CB90C VA: 0x9CB90C Slot: 4
+	protected override void OnShow() { }
+
+	// RVA: 0x9CBC94 Offset: 0x9CBC94 VA: 0x9CBC94 Slot: 5
+	protected override void OnHide() { }
+
+	// RVA: 0x9CBC98 Offset: 0x9CBC98 VA: 0x9CBC98
+	public void .ctor() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9CBCA0 Offset: 0x9CBCA0 VA: 0x9CBCA0
+	private void <OnShow>b__5_3(Sequence sequence, PhoneTaskView view) { }
+}
+
+// Namespace: Framework.Novel.Modals.Inventory
+public class InventoryItemView : MonoBehaviour // TypeDefIndex: 6831
+{
+	// Fields
+	[SerializeField]
+	private TextMeshProUGUI _name; // 0x10
+	[SerializeField]
+	private Image _thumbnail; // 0x14
+
+	// Methods
+
+	// RVA: 0x9CBE7C Offset: 0x9CBE7C VA: 0x9CBE7C
+	public void Setup(ItemConfig itemConfig) { }
+
+	// RVA: 0x9CBEE8 Offset: 0x9CBEE8 VA: 0x9CBEE8
+	public void .ctor() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+[Serializable]
+private sealed class InventoryModal.<>c // TypeDefIndex: 6832
+{
+	// Fields
+	public static readonly InventoryModal.<>c <>9; // 0x0
+	public static Action<ItemConfig, InventoryItemView> <>9__10_1; // 0x4
+
+	// Methods
+
+	// RVA: 0x9CC32C Offset: 0x9CC32C VA: 0x9CC32C
+	private static void .cctor() { }
+
+	// RVA: 0x9CC390 Offset: 0x9CC390 VA: 0x9CC390
+	public void .ctor() { }
+
+	// RVA: 0x9CC398 Offset: 0x9CC398 VA: 0x9CC398
+	internal void <RefreshView>b__10_1(ItemConfig itemConfig, InventoryItemView view) { }
+}
+
+// Namespace: Framework.Novel.Modals.Inventory
+public class InventoryModal : BaseModal // TypeDefIndex: 6833
+{
+	// Fields
+	[SerializeField]
+	private Transform _root; // 0x20
+	[SerializeField]
+	private InventoryItemView _inventoryItemView; // 0x24
+	[SerializeField]
+	private GameObject _scrollRectHolder; // 0x28
+	[SerializeField]
+	private GameObject _emptyInventoryHolder; // 0x2C
+	private ItemConfigsProvider _itemConfigsProvider; // 0x30
+	private List<string> _inventory; // 0x34
+
+	// Methods
+
+	// RVA: 0x9CBEF0 Offset: 0x9CBEF0 VA: 0x9CBEF0
+	public void Init(List<string> inventory) { }
+
+	// RVA: 0x9CBEF8 Offset: 0x9CBEF8 VA: 0x9CBEF8 Slot: 9
+	protected override void OnInit(IContext context) { }
+
+	// RVA: 0x9CBFC8 Offset: 0x9CBFC8 VA: 0x9CBFC8 Slot: 10
+	protected override void OnShow() { }
+
+	// RVA: 0x9CC254 Offset: 0x9CC254 VA: 0x9CC254 Slot: 11
+	protected override void OnHide() { }
+
+	// RVA: 0x9CBFCC Offset: 0x9CBFCC VA: 0x9CBFCC
+	private void RefreshView() { }
+
+	// RVA: 0x9CC258 Offset: 0x9CC258 VA: 0x9CC258
+	public void .ctor() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9CC2C0 Offset: 0x9CC2C0 VA: 0x9CC2C0
+	private ItemConfig <RefreshView>b__10_0(string itemUid) { }
+}
+
+// Namespace: Framework.Novel.Modals.Gallery
+public class GalleryItem // TypeDefIndex: 6834
+{
+	// Fields
+	private readonly ActionSceneConfig _actionSceneConfig; // 0x8
+	private readonly SlidesConfig _slidesConfig; // 0xC
+	private readonly Action _selectCallback; // 0x10
+	[CompilerGenerated]
+	private readonly string <Uid>k__BackingField; // 0x14
+	[CompilerGenerated]
+	private readonly Sprite <Thumbnail>k__BackingField; // 0x18
+	[CompilerGenerated]
+	private bool <Unlocked>k__BackingField; // 0x1C
+	[CompilerGenerated]
+	private readonly int <SortOrder>k__BackingField; // 0x20
+	[CompilerGenerated]
+	private readonly PatreonTierConfig <PatreonTierConfig>k__BackingField; // 0x24
+	[CompilerGenerated]
+	private readonly bool <IsActionScene>k__BackingField; // 0x28
+
+	// Properties
+	public string Uid { get; }
+	public Sprite Thumbnail { get; }
+	public bool Unlocked { get; set; }
+	public int SortOrder { get; }
+	public PatreonTierConfig PatreonTierConfig { get; }
+	public bool IsActionScene { get; }
+
+	// Methods
+
+	[CompilerGenerated]
+	// RVA: 0x9CC3C0 Offset: 0x9CC3C0 VA: 0x9CC3C0
+	public string get_Uid() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9CC3C8 Offset: 0x9CC3C8 VA: 0x9CC3C8
+	public Sprite get_Thumbnail() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9CC3D0 Offset: 0x9CC3D0 VA: 0x9CC3D0
+	public bool get_Unlocked() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9CC3D8 Offset: 0x9CC3D8 VA: 0x9CC3D8
+	private void set_Unlocked(bool value) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9CC3E0 Offset: 0x9CC3E0 VA: 0x9CC3E0
+	public int get_SortOrder() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9CC3E8 Offset: 0x9CC3E8 VA: 0x9CC3E8
+	public PatreonTierConfig get_PatreonTierConfig() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9CC3F0 Offset: 0x9CC3F0 VA: 0x9CC3F0
+	public bool get_IsActionScene() { }
+
+	// RVA: 0x9CC3F8 Offset: 0x9CC3F8 VA: 0x9CC3F8
+	public void .ctor(ActionSceneConfig actionSceneConfig, Action selectCallback) { }
+
+	// RVA: 0x9CC450 Offset: 0x9CC450 VA: 0x9CC450
+	public void .ctor(SlidesConfig slidesConfig, Action selectCallback) { }
+
+	// RVA: 0x9CC4A8 Offset: 0x9CC4A8 VA: 0x9CC4A8
+	public void RefreshUnlockState(ProgressManager progressManager) { }
+
+	// RVA: 0x9CC580 Offset: 0x9CC580 VA: 0x9CC580
+	public void InvokeSelect() { }
+}
+
+// Namespace: Framework.Novel.Modals.Gallery
+public class GalleryItemView : MonoBehaviour // TypeDefIndex: 6835
+{
+	// Fields
+	[SerializeField]
+	private Button _button; // 0x10
+	[SerializeField]
+	private Image _thumbnail; // 0x14
+	[SerializeField]
+	private GameObject[] _actionSceneHolders; // 0x18
+	[SerializeField]
+	private GameObject[] _slidesHolders; // 0x1C
+	[SerializeField]
+	private Image _patreonIcon; // 0x20
+	[SerializeField]
+	private GameObject[] _lockHolders; // 0x24
+	private Action _buttonCallback; // 0x28
+	[CompilerGenerated]
+	private GalleryItem <GalleryItem>k__BackingField; // 0x2C
+
+	// Properties
+	public GalleryItem GalleryItem { get; set; }
+
+	// Methods
+
+	[CompilerGenerated]
+	// RVA: 0x9CC59C Offset: 0x9CC59C VA: 0x9CC59C
+	public GalleryItem get_GalleryItem() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9CC5A4 Offset: 0x9CC5A4 VA: 0x9CC5A4
+	private void set_GalleryItem(GalleryItem value) { }
+
+	// RVA: 0x9CC5AC Offset: 0x9CC5AC VA: 0x9CC5AC
+	public void Setup(GalleryItem galleryItem) { }
+
+	// RVA: 0x9CC754 Offset: 0x9CC754 VA: 0x9CC754
+	public void RefreshUnlockState() { }
+
+	// RVA: 0x9CC788 Offset: 0x9CC788 VA: 0x9CC788
+	private void ButtonHandler() { }
+
+	// RVA: 0x9CC7E0 Offset: 0x9CC7E0 VA: 0x9CC7E0
+	public void .ctor() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+[Serializable]
+private sealed class GalleryModal.<>c // TypeDefIndex: 6836
+{
+	// Fields
+	public static readonly GalleryModal.<>c <>9; // 0x0
+	public static Func<SlidesConfig, bool> <>9__19_2; // 0x4
+	public static Func<ActionSceneConfig, bool> <>9__19_4; // 0x8
+	public static Func<GalleryItem, int> <>9__19_0; // 0xC
+	public static Func<GalleryItemView, int> <>9__20_2; // 0x10
+	public static Func<GalleryItemView, int> <>9__20_3; // 0x14
+	public static Func<GalleryItemView, int> <>9__20_4; // 0x18
+
+	// Methods
+
+	// RVA: 0x9CF210 Offset: 0x9CF210 VA: 0x9CF210
+	private static void .cctor() { }
+
+	// RVA: 0x9CF274 Offset: 0x9CF274 VA: 0x9CF274
+	public void .ctor() { }
+
+	// RVA: 0x9CF27C Offset: 0x9CF27C VA: 0x9CF27C
+	internal bool <InstantiateItems>b__19_2(SlidesConfig slidesConfig) { }
+
+	// RVA: 0x9CF298 Offset: 0x9CF298 VA: 0x9CF298
+	internal bool <InstantiateItems>b__19_4(ActionSceneConfig actionSceneConfig) { }
+
+	// RVA: 0x9CF2B4 Offset: 0x9CF2B4 VA: 0x9CF2B4
+	internal int <InstantiateItems>b__19_0(GalleryItem x) { }
+
+	// RVA: 0x9CF2D0 Offset: 0x9CF2D0 VA: 0x9CF2D0
+	internal int <RefreshView>b__20_2(GalleryItemView x) { }
+
+	// RVA: 0x9CF300 Offset: 0x9CF300 VA: 0x9CF300
+	internal int <RefreshView>b__20_3(GalleryItemView x) { }
+
+	// RVA: 0x9CF32C Offset: 0x9CF32C VA: 0x9CF32C
+	internal int <RefreshView>b__20_4(GalleryItemView x) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class GalleryModal.<>c__DisplayClass19_0 // TypeDefIndex: 6837
+{
+	// Fields
+	public SlidesConfig slidesConfig; // 0x8
+	public GalleryModal <>4__this; // 0xC
+
+	// Methods
+
+	// RVA: 0x9CE2E8 Offset: 0x9CE2E8 VA: 0x9CE2E8
+	public void .ctor() { }
+
+	// RVA: 0x9CF358 Offset: 0x9CF358 VA: 0x9CF358
+	internal void <InstantiateItems>b__3() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class GalleryModal.<>c__DisplayClass19_1 // TypeDefIndex: 6838
+{
+	// Fields
+	public ActionSceneConfig actionSceneConfig; // 0x8
+	public GalleryModal <>4__this; // 0xC
+
+	// Methods
+
+	// RVA: 0x9CE2F0 Offset: 0x9CE2F0 VA: 0x9CE2F0
+	public void .ctor() { }
+
+	// RVA: 0x9CF380 Offset: 0x9CF380 VA: 0x9CF380
+	internal void <InstantiateItems>b__5() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class GalleryModal.<>c__DisplayClass22_0 // TypeDefIndex: 6839
+{
+	// Fields
+	public SlidesConfig slidesConfig; // 0x8
+	public GalleryModal <>4__this; // 0xC
+
+	// Methods
+
+	// RVA: 0x9CEBCC Offset: 0x9CEBCC VA: 0x9CEBCC
+	public void .ctor() { }
+
+	// RVA: 0x9CF3A8 Offset: 0x9CF3A8 VA: 0x9CF3A8
+	internal void <TryToStartSlides>b__2(PatreonModal modal) { }
+
+	// RVA: 0x9CF3D8 Offset: 0x9CF3D8 VA: 0x9CF3D8
+	internal void <TryToStartSlides>b__0(SlidesActivity activity) { }
+
+	// RVA: 0x9CF3F8 Offset: 0x9CF3F8 VA: 0x9CF3F8
+	internal void <TryToStartSlides>b__1(SlidesActivity _) { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+private sealed class GalleryModal.<>c__DisplayClass23_0 // TypeDefIndex: 6840
+{
+	// Fields
+	public ActionSceneConfig actionSceneConfig; // 0x8
+	public GalleryModal <>4__this; // 0xC
+
+	// Methods
+
+	// RVA: 0x9CEF60 Offset: 0x9CEF60 VA: 0x9CEF60
+	public void .ctor() { }
+
+	// RVA: 0x9CF470 Offset: 0x9CF470 VA: 0x9CF470
+	internal void <TryToStartActionScene>b__2(PatreonModal modal) { }
+
+	// RVA: 0x9CF4A0 Offset: 0x9CF4A0 VA: 0x9CF4A0
+	internal void <TryToStartActionScene>b__0(ActionSceneActivity activity) { }
+
+	// RVA: 0x9CF4C0 Offset: 0x9CF4C0 VA: 0x9CF4C0
+	internal void <TryToStartActionScene>b__1(ActionSceneActivity _) { }
+}
+
+// Namespace: Framework.Novel.Modals.Gallery
+public class GalleryModal : BaseModal // TypeDefIndex: 6841
+{
+	// Fields
+	[SerializeField]
+	private Transform _root; // 0x20
+	[SerializeField]
+	private GalleryItemView _galleryItemPrefab; // 0x24
+	[SerializeField]
+	private string _unlockAllPatreonTier; // 0x28
+	[SerializeField]
+	private Button _unlockAllButton; // 0x2C
+	[SerializeField]
+	private Image _patreonIcon; // 0x30
+	[SerializeField]
+	private bool _sortByUnlocked; // 0x34
+	[SerializeField]
+	private Button _resetUnlock; // 0x38
+	private ActionSceneConfigsProvider _actionSceneConfigsProvider; // 0x3C
+	private SlidesConfigsProvider _slidesConfigsProvider; // 0x40
+	private ModalsManager _modalsManager; // 0x44
+	private ActivitiesManager _activitiesManager; // 0x48
+	private PatreonManager _patreonManager; // 0x4C
+	private ProgressManager _progressManager; // 0x50
+	private List<GalleryItem> _galleryItems; // 0x54
+	private List<GalleryItemView> _galleryItemViews; // 0x58
+
+	// Methods
+
+	// RVA: 0x9CC7E8 Offset: 0x9CC7E8 VA: 0x9CC7E8 Slot: 9
+	protected override void OnInit(IContext context) { }
+
+	// RVA: 0x9CDA64 Offset: 0x9CDA64 VA: 0x9CDA64
+	private void ResetParticularUnlocksAllButtonHandler() { }
+
+	// RVA: 0x9CE2E0 Offset: 0x9CE2E0 VA: 0x9CE2E0 Slot: 10
+	protected override void OnShow() { }
+
+	// RVA: 0x9CE2E4 Offset: 0x9CE2E4 VA: 0x9CE2E4 Slot: 11
+	protected override void OnHide() { }
+
+	// RVA: 0x9CCCE8 Offset: 0x9CCCE8 VA: 0x9CCCE8
+	private void InstantiateItems() { }
+
+	// RVA: 0x9CDB08 Offset: 0x9CDB08 VA: 0x9CDB08
+	private void RefreshView() { }
+
+	// RVA: 0x9CE2F8 Offset: 0x9CE2F8 VA: 0x9CE2F8
+	private void UnlockAllButtonHandler() { }
+
+	// RVA: 0x9CE840 Offset: 0x9CE840 VA: 0x9CE840
+	private void TryToStartSlides(SlidesConfig slidesConfig) { }
+
+	// RVA: 0x9CEBD4 Offset: 0x9CEBD4 VA: 0x9CEBD4
+	private void TryToStartActionScene(ActionSceneConfig actionSceneConfig) { }
+
+	// RVA: 0x9CEF68 Offset: 0x9CEF68 VA: 0x9CEF68
+	public void .ctor() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9CF080 Offset: 0x9CF080 VA: 0x9CF080
+	private void <InstantiateItems>b__19_1(GalleryItem config, GalleryItemView view) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9CF154 Offset: 0x9CF154 VA: 0x9CF154
+	private bool <RefreshView>b__20_0(ActionSceneConfig x) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9CF184 Offset: 0x9CF184 VA: 0x9CF184
+	private bool <RefreshView>b__20_1(SlidesConfig x) { }
+
+	[CompilerGenerated]
+	// RVA: 0x9CF1B4 Offset: 0x9CF1B4 VA: 0x9CF1B4
+	private void <UnlockAllButtonHandler>b__21_0(PatreonModal modal) { }
+}
+
+// Namespace: Framework.Modals.Settings
+public class SettingsModal : BaseModal // TypeDefIndex: 6842
+{
+	// Fields
+	[SerializeField]
+	private SettingsViewTabs _settingsView; // 0x20
+	private SettingsManager _settingsManager; // 0x24
+
+	// Methods
+
+	// RVA: 0x9CF538 Offset: 0x9CF538 VA: 0x9CF538 Slot: 9
+	protected override void OnInit(IContext context) { }
+
+	// RVA: 0x9CF62C Offset: 0x9CF62C VA: 0x9CF62C Slot: 10
+	protected override void OnShow() { }
+
+	// RVA: 0x9CF654 Offset: 0x9CF654 VA: 0x9CF654 Slot: 11
+	protected override void OnHide() { }
+
+	// RVA: 0x9CF678 Offset: 0x9CF678 VA: 0x9CF678
+	public void .ctor() { }
+}
+
+// Namespace: Framework.Modals.Saves
+public class IncompatibleVersionPopup : ShowableWithAnimator // TypeDefIndex: 6843
+{
+	// Fields
+	[SerializeField]
+	private Button _closeButton; // 0x30
+
+	// Methods
+
+	// RVA: 0x9CF6E0 Offset: 0x9CF6E0 VA: 0x9CF6E0
+	public void Init() { }
+
+	// RVA: 0x9CF760 Offset: 0x9CF760 VA: 0x9CF760 Slot: 10
+	protected override void OnShowing() { }
+
+	// RVA: 0x9CF764 Offset: 0x9CF764 VA: 0x9CF764 Slot: 11
+	protected override void OnShown() { }
+
+	// RVA: 0x9CF768 Offset: 0x9CF768 VA: 0x9CF768 Slot: 12
+	protected override void OnHiding() { }
+
+	// RVA: 0x9CF76C Offset: 0x9CF76C VA: 0x9CF76C Slot: 13
+	protected override void OnHidden() { }
+
+	// RVA: 0x9CF770 Offset: 0x9CF770 VA: 0x9CF770
+	public void .ctor() { }
+}
+
+// Namespace: Framework.Modals.Saves
+public class SaveMetaView : MonoBehaviour // TypeDefIndex: 6844
+{
+	// Fields
+	[SerializeField]
+	private Button _selectButton; // 0x10
+	[SerializeField]
+	private Button _deleteButton; // 0x14
+	[SerializeField]
+	private TextMeshProUGUI _nameText; // 0x18
+	[SerializeField]
+	private TextMeshProUGUI _descriptionText; // 0x1C
+	[SerializeField]
+	private RawImage _saveTexture; // 0x20
+	[SerializeField]
+	private TextMeshProUGUI _timeText; // 0x24
+	[SerializeField]
+	private TextMeshProUGUI _versionText; // 0x28
+	[SerializeField]
+	private Color _currentVersion; // 0x2C
+	[SerializeField]
+	private Color _compatibleVersion; // 0x3C
+	[SerializeField]
+	private Color _incompatibleVersion; // 0x4C
+	private SaveMetaDto _saveMetaDto; // 0x5C
+	private Action<SaveMetaDto> _selectButtonCallback; // 0x60
+	private Action<SaveMetaDto> _deleteButtonCallback; // 0x64
+
+	// Methods
+
+	// RVA: 0x9CF7D8 Offset: 0x9CF7D8 VA: 0x9CF7D8
+	private void Start() { }
+
+	// RVA: 0x9CF8C0 Offset: 0x9CF8C0 VA: 0x9CF8C0
+	private void SelectButtonHandler() { }
+
+	// RVA: 0x9CF8E4 Offset: 0x9CF8E4 VA: 0x9CF8E4
+	private void DeleteButtonHandler() { }
+
+	// RVA: 0x9CF908 Offset: 0x9CF908 VA: 0x9CF908
+	public void Setup(SaveMetaDto saveMetaDto, Action<SaveMetaDto> selectButtonCallback, Action<SaveMetaDto> deleteButtonCallback) { }
+
+	// RVA: 0x9CFB28 Offset: 0x9CFB28 VA: 0x9CFB28
+	public void SetCompatible(bool current, bool compatible) { }
+
+	// RVA: 0x9CFBB8 Offset: 0x9CFBB8 VA: 0x9CFBB8
+	public void .ctor() { }
+}
+
+// Namespace: 
+[CompilerGenerated]
+[Serializable]
+private sealed class SavesModal.<>c // TypeDefIndex: 6845
+{
+	// Fields
+	public static readonly SavesModal.<>c <>9; // 0x0
+	public static Func<SaveMetaDto, double> <>9__8_0; // 0x4
+
+	// Methods
+
+	// RVA: 0x9D01A4 Offset: 0x9D01A4 VA: 0x9D01A4
+	private static void .cctor() { }
+
+	// RVA: 0x9D0208 Offset: 0x9D0208 VA: 0x9D0208
+	public void .ctor() { }
+
+	// RVA: 0x9D0210 Offset: 0x9D0210 VA: 0x9D0210
+	internal double <RefreshSaves>b__8_0(SaveMetaDto x) { }
+}
+
+// Namespace: Framework.Modals.Saves
+public class SavesModal : BaseModal // TypeDefIndex: 6846
+{
+	// Fields
+	[SerializeField]
+	private Transform _root; // 0x20
+	[SerializeField]
+	private IncompatibleVersionPopup _incompatibleVersionPopup; // 0x24
+	[SerializeField]
+	private SaveMetaView _saveMetaViewPrefab; // 0x28
+	private SavesManager _savesManager; // 0x2C
+	private Action<SaveMetaDto> _saveMetaDtoSelected; // 0x30
+
+	// Methods
+
+	// RVA: 0x9CFC20 Offset: 0x9CFC20 VA: 0x9CFC20 Slot: 9
+	protected override void OnInit(IContext context) { }
+
+	// RVA: 0x9CFD08 Offset: 0x9CFD08 VA: 0x9CFD08
+	public void Setup(Action<SaveMetaDto> saveMetaDtoSelected) { }
+
+	// RVA: 0x9CFD10 Offset: 0x9CFD10 VA: 0x9CFD10 Slot: 10
+	protected override void OnShow() { }
+
+	// RVA: 0x9CFD40 Offset: 0x9CFD40 VA: 0x9CFD40
+	private void RefreshSaves() { }
+
+	// RVA: 0x9CFF28 Offset: 0x9CFF28 VA: 0x9CFF28
+	private void SaveSelectedHandler(SaveMetaDto saveMetaDto) { }
+
+	// RVA: 0x9CFFAC Offset: 0x9CFFAC VA: 0x9CFFAC
+	private void SaveDeletedHandler(SaveMetaDto saveMetaDto) { }
+
+	// RVA: 0x9CFFE4 Offset: 0x9CFFE4 VA: 0x9CFFE4 Slot: 11
+	protected override void OnHide() { }
+
+	// RVA: 0x9CFFE8 Offset: 0x9CFFE8 VA: 0x9CFFE8
+	public void .ctor() { }
+
+	[CompilerGenerated]
+	// RVA: 0x9D0050 Offset: 0x9D0050 VA: 0x9D0050
+	private void <RefreshSaves>b__8_1(SaveMetaDto dto, SaveMetaView view) { }
+}
+
+// Namespace: Framework.Modals.Patreon
+public class PatreonModal : BaseModal // TypeDefIndex: 6847
+{
+	// Fields
+	[SerializeField]
+	private PatreonLoginView _patreonLoginView; // 0x20
+	[SerializeField]
+	private GameObject[] _targetTierHolders; // 0x24
+	[SerializeField]
+	private Button[] _upgradePatreonButtons; // 0x28
+	[SerializeField]
+	private Button _refreshPatreonButton; // 0x2C
+	private PatreonManager _patreonManager; // 0x30
+	private string _targetTierLink; // 0x34
+	private PatreonTierConfig _targetPatreonTierConfig; // 0x38
+
+	// Methods
+
+	// RVA: 0x9D0230 Offset: 0x9D0230 VA: 0x9D0230 Slot: 9
+	protected override void OnInit(IContext context) { }
+
+	// RVA: 0x9D03E0 Offset: 0x9D03E0 VA: 0x9D03E0
+	private void PatreonStateChangedHandler() { }
+
+	// RVA: 0x9D04BC Offset: 0x9D04BC VA: 0x9D04BC
+	private void RefreshPatreonHandler() { }
+
+	// RVA: 0x9D05C4 Offset: 0x9D05C4 VA: 0x9D05C4
+	private void UpgradePatreonHandler() { }
+
+	// RVA: 0x9CF1DC Offset: 0x9CF1DC VA: 0x9CF1DC
+	public void Setup(string targetPatreonTier) { }
+
+	// RVA: 0x9D072C Offset: 0x9D072C VA: 0x9D072C
+	public void Setup(PatreonTierConfig targetPatreonTierConfig) { }
